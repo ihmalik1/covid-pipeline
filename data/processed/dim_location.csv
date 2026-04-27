@@ -4,6 +4,7 @@ Albania,Albania,,,,41.1533,20.1683
 Algeria,Algeria,,,,28.0339,1.6596
 Andorra,Andorra,,,,42.5063,1.5218
 Angola,Angola,,,,-11.2027,17.8739
+Antarctica,Antarctica,,,,-71.9499,23.347
 Antigua and Barbuda,Antigua and Barbuda,,,,17.0608,-61.7964
 Argentina,Argentina,,,,-38.4161,-63.6167
 Armenia,Armenia,,,,40.0691,45.0382
@@ -28,7 +29,7 @@ Belarus,Belarus,,,,53.7098,27.9534
 "Flemish Brabant, Belgium",Belgium,Flemish Brabant,,,50.9167,4.5833
 "Hainaut, Belgium",Belgium,Hainaut,,,50.5257,4.0621
 "Liege, Belgium",Belgium,Liege,,,50.4496,5.8492
-"Limburg, Belgium",Belgium,Limburg,,,50.9739,5.3420000000000005
+"Limburg, Belgium",Belgium,Limburg,,,50.9739,5.342
 "Luxembourg, Belgium",Belgium,Luxembourg,,,50.0547,5.4677
 "Namur, Belgium",Belgium,Namur,,,50.331,4.8221
 "Unknown, Belgium",Belgium,Unknown,,,,
@@ -140,6 +141,7 @@ Chad,Chad,,,,15.4542,18.7322
 "Sichuan, China",China,Sichuan,,,30.6171,102.7103
 "Tianjin, China",China,Tianjin,,,39.3054,117.323
 "Tibet, China",China,Tibet,,,31.6927,88.0924
+"Unknown, China",China,Unknown,,,,
 "Xinjiang, China",China,Xinjiang,,,41.1129,85.2401
 "Yunnan, China",China,Yunnan,,,24.974,101.487
 "Zhejiang, China",China,Zhejiang,,,29.1832,120.0934
@@ -153,9 +155,9 @@ Chad,Chad,,,,15.4542,18.7322
 "Capital District, Colombia",Colombia,Capital District,,,4.711,-74.0721
 "Caqueta, Colombia",Colombia,Caqueta,,,0.8699,-73.8419
 "Casanare, Colombia",Colombia,Casanare,,,5.7589,-71.5724
-"Cauca, Colombia",Colombia,Cauca,,,2.705,-76.82600000000002
+"Cauca, Colombia",Colombia,Cauca,,,2.705,-76.826
 "Cesar, Colombia",Colombia,Cesar,,,9.3373,-73.6536
-"Choco, Colombia",Colombia,Choco,,,5.2528,-76.82600000000002
+"Choco, Colombia",Colombia,Choco,,,5.2528,-76.826
 "Cordoba, Colombia",Colombia,Cordoba,,,8.0493,-75.574
 "Cundinamarca, Colombia",Colombia,Cundinamarca,,,5.026,-74.03
 "Guainia, Colombia",Colombia,Guainia,,,2.5854,-68.5247
@@ -183,7 +185,7 @@ Congo (Kinshasa),Congo (Kinshasa),,,,-4.0383,21.7587
 Costa Rica,Costa Rica,,,,9.7489,-83.7534
 Cote d'Ivoire,Cote d'Ivoire,,,,7.54,-5.5471
 Croatia,Croatia,,,,45.1,15.2
-Cuba,Cuba,,,,21.521757,-77.78116700000002
+Cuba,Cuba,,,,21.521757,-77.781167
 Cyprus,Cyprus,,,,35.1264,33.4299
 Czechia,Czechia,,,,49.8175,15.473
 "Faroe Islands, Denmark",Denmark,Faroe Islands,,,61.8926,-6.9118
@@ -194,7 +196,7 @@ Djibouti,Djibouti,,,,11.8251,42.5903
 Dominica,Dominica,,,,15.415,-61.371
 Dominican Republic,Dominican Republic,,,,18.7357,-70.1627
 Ecuador,Ecuador,,,,-1.8312,-78.1834
-Egypt,Egypt,,,,26.820553000000004,30.802498
+Egypt,Egypt,,,,26.820553,30.802498
 El Salvador,El Salvador,,,,13.7942,-88.8965
 Equatorial Guinea,Equatorial Guinea,,,,1.6508,10.2679
 Eritrea,Eritrea,,,,15.1794,39.7823
@@ -213,6 +215,7 @@ Finland,Finland,,,,61.92411,25.748151
 "Saint Barthelemy, France",France,Saint Barthelemy,,,17.9,-62.8333
 "Saint Pierre and Miquelon, France",France,Saint Pierre and Miquelon,,,46.8852,-56.3159
 "St Martin, France",France,St Martin,,,18.0708,-63.0501
+"Wallis and Futuna, France",France,Wallis and Futuna,,,-14.2938,-178.1165
 France,France,,,,46.2276,2.2137
 Gabon,Gabon,,,,-0.8037,11.6094
 Gambia,Gambia,,,,13.4432,-15.3101
@@ -240,7 +243,7 @@ Grenada,Grenada,,,,12.1165,-61.679
 Guatemala,Guatemala,,,,15.7835,-90.2308
 Guinea,Guinea,,,,9.9456,-9.6966
 Guinea-Bissau,Guinea-Bissau,,,,11.8037,-15.1804
-Guyana,Guyana,,,,4.860416000000002,-58.93018000000001
+Guyana,Guyana,,,,4.860416,-58.93018
 Haiti,Haiti,,,,18.9712,-72.2852
 Holy See,Holy See,,,,41.9029,12.4534
 Honduras,Honduras,,,,15.2,-86.2419
@@ -251,7 +254,7 @@ Iceland,Iceland,,,,64.9631,-19.0208
 "Arunachal Pradesh, India",India,Arunachal Pradesh,,,27.768456,96.384277
 "Assam, India",India,Assam,,,26.357149,92.830441
 "Bihar, India",India,Bihar,,,25.679658,85.60484
-"Chandigarh, India",India,Chandigarh,,,30.733839,76.76827800000002
+"Chandigarh, India",India,Chandigarh,,,30.733839,76.768278
 "Chhattisgarh, India",India,Chhattisgarh,,,21.264705,82.035366
 "Dadra and Nagar Haveli and Daman and Diu, India",India,Dadra and Nagar Haveli and Daman and Diu,,,20.194742,73.080901
 "Delhi, India",India,Delhi,,,28.646519,77.10898
@@ -264,7 +267,7 @@ Iceland,Iceland,,,,64.9631,-19.0208
 "Karnataka, India",India,Karnataka,,,14.70518,76.166436
 "Kerala, India",India,Kerala,,,10.450898,76.405749
 "Ladakh, India",India,Ladakh,,,34.1526,77.5771
-"Lakshadweep, India",India,Lakshadweep,,,13.6999972,72.18333259999999
+"Lakshadweep, India",India,Lakshadweep,,,13.6999972,72.1833326
 "Madhya Pradesh, India",India,Madhya Pradesh,,,23.541513,78.289633
 "Maharashtra, India",India,Maharashtra,,,19.449759,76.108221
 "Manipur, India",India,Manipur,,,24.738975,93.882541
@@ -273,7 +276,7 @@ Iceland,Iceland,,,,64.9631,-19.0208
 "Nagaland, India",India,Nagaland,,,26.06702,94.470302
 "Odisha, India",India,Odisha,,,20.505428,84.418059
 "Puducherry, India",India,Puducherry,,,11.882658,78.86498
-"Punjab, India",India,Punjab,,,30.841465000000003,75.40879
+"Punjab, India",India,Punjab,,,30.841465,75.40879
 "Rajasthan, India",India,Rajasthan,,,26.583423,73.847973
 "Sikkim, India",India,Sikkim,,,27.571671,88.472712
 "Tamil Nadu, India",India,Tamil Nadu,,,11.006091,78.400624
@@ -284,7 +287,7 @@ Iceland,Iceland,,,,64.9631,-19.0208
 "Uttarakhand, India",India,Uttarakhand,,,30.156447,79.197608
 "West Bengal, India",India,West Bengal,,,23.814082,87.979803
 Indonesia,Indonesia,,,,-0.7893,113.9213
-Iran,Iran,,,,32.427908,53.68804599999999
+Iran,Iran,,,,32.427908,53.688046
 Iraq,Iraq,,,,33.223191,43.679291
 Ireland,Ireland,,,,53.1424,-7.6921
 Israel,Israel,,,,31.046051,34.851612
@@ -304,7 +307,7 @@ Israel,Israel,,,,31.046051,34.851612
 "Piemonte, Italy",Italy,Piemonte,,,45.0732745,7.680687483
 "Puglia, Italy",Italy,Puglia,,,41.12559576,16.86736689
 "Sardegna, Italy",Italy,Sardegna,,,39.21531192,9.110616306
-"Sicilia, Italy",Italy,Sicilia,,,38.11569725,13.362356699999998
+"Sicilia, Italy",Italy,Sicilia,,,38.11569725,13.3623567
 "Toscana, Italy",Italy,Toscana,,,43.76923077,11.25588885
 "Umbria, Italy",Italy,Umbria,,,43.10675841,12.38824698
 "Valle d'Aosta, Italy",Italy,Valle d'Aosta,,,45.73750286,7.320149366
@@ -315,54 +318,56 @@ Jamaica,Jamaica,,,,18.1096,-77.2975
 "Aomori, Japan",Japan,Aomori,,,40.781541,140.828896
 "Chiba, Japan",Japan,Chiba,,,35.510141,140.198917
 "Ehime, Japan",Japan,Ehime,,,33.624835,132.856842
-"Fukui, Japan",Japan,Fukui,,,35.846614,136.22465400000002
+"Fukui, Japan",Japan,Fukui,,,35.846614,136.224654
 "Fukuoka, Japan",Japan,Fukuoka,,,33.526032,130.666949
 "Fukushima, Japan",Japan,Fukushima,,,37.378867,140.223295
 "Gifu, Japan",Japan,Gifu,,,35.778671,137.055925
 "Gunma, Japan",Japan,Gunma,,,36.504479,138.985605
-"Hiroshima, Japan",Japan,Hiroshima,,,34.605309000000005,132.788719
+"Hiroshima, Japan",Japan,Hiroshima,,,34.605309,132.788719
 "Hokkaido, Japan",Japan,Hokkaido,,,43.385711,142.552318
 "Hyogo, Japan",Japan,Hyogo,,,35.039913,134.828057
 "Ibaraki, Japan",Japan,Ibaraki,,,36.303588,140.319591
 "Ishikawa, Japan",Japan,Ishikawa,,,36.769464,136.771027
 "Iwate, Japan",Japan,Iwate,,,39.593287,141.361777
 "Kagawa, Japan",Japan,Kagawa,,,34.217292,133.969047
-"Kagoshima, Japan",Japan,Kagoshima,,,31.009484000000004,130.430665
+"Kagoshima, Japan",Japan,Kagoshima,,,31.009484,130.430665
 "Kanagawa, Japan",Japan,Kanagawa,,,35.415312,139.338983
 "Kochi, Japan",Japan,Kochi,,,33.422519,133.367307
-"Kumamoto, Japan",Japan,Kumamoto,,,32.608154,130.74523100000002
+"Kumamoto, Japan",Japan,Kumamoto,,,32.608154,130.745231
 "Kyoto, Japan",Japan,Kyoto,,,35.253815,135.443341
 "Mie, Japan",Japan,Mie,,,34.508018,136.376013
 "Miyagi, Japan",Japan,Miyagi,,,38.446859,140.927086
-"Miyazaki, Japan",Japan,Miyazaki,,,32.193203999999994,131.299374
+"Miyazaki, Japan",Japan,Miyazaki,,,32.193204,131.299374
 "Nagano, Japan",Japan,Nagano,,,36.132134,138.045528
 "Nagasaki, Japan",Japan,Nagasaki,,,33.235712,129.608033
 "Nara, Japan",Japan,Nara,,,34.317451,135.871644
 "Niigata, Japan",Japan,Niigata,,,37.521819,138.918647
-"Oita, Japan",Japan,Oita,,,33.200697,131.43323999999998
+"Oita, Japan",Japan,Oita,,,33.200697,131.43324
 "Okayama, Japan",Japan,Okayama,,,34.89246,133.826252
 "Okinawa, Japan",Japan,Okinawa,,,25.768923,126.668016
-"Osaka, Japan",Japan,Osaka,,,34.620965000000005,135.507481
+"Osaka, Japan",Japan,Osaka,,,34.620965,135.507481
 "Port Quarantine, Japan",Japan,Port Quarantine,,,,
 "Saga, Japan",Japan,Saga,,,33.286977,130.115738
 "Saitama, Japan",Japan,Saitama,,,35.997101,139.347635
-"Shiga, Japan",Japan,Shiga,,,35.21582700000001,136.138064
-"Shimane, Japan",Japan,Shimane,,,35.07076,132.55406399999998
-"Shizuoka, Japan",Japan,Shizuoka,,,34.916975,138.40778400000002
+"Shiga, Japan",Japan,Shiga,,,35.215827,136.138064
+"Shimane, Japan",Japan,Shimane,,,35.07076,132.554064
+"Shizuoka, Japan",Japan,Shizuoka,,,34.916975,138.407784
 "Tochigi, Japan",Japan,Tochigi,,,36.689912,139.819213
 "Tokushima, Japan",Japan,Tokushima,,,33.919178,134.242091
 "Tokyo, Japan",Japan,Tokyo,,,35.711343,139.446921
 "Tottori, Japan",Japan,Tottori,,,35.359069,133.863619
-"Toyama, Japan",Japan,Toyama,,,36.637464,137.26934599999998
+"Toyama, Japan",Japan,Toyama,,,36.637464,137.269346
 "Unknown, Japan",Japan,Unknown,,,,
 "Wakayama, Japan",Japan,Wakayama,,,33.911879,135.505446
 "Yamagata, Japan",Japan,Yamagata,,,38.448396,140.102154
-"Yamaguchi, Japan",Japan,Yamaguchi,,,34.201190000000004,131.573293
-"Yamanashi, Japan",Japan,Yamanashi,,,35.612364,138.61148899999998
+"Yamaguchi, Japan",Japan,Yamaguchi,,,34.20119,131.573293
+"Yamanashi, Japan",Japan,Yamanashi,,,35.612364,138.611489
 Jordan,Jordan,,,,31.24,36.51
 Kazakhstan,Kazakhstan,,,,48.0196,66.9237
 Kenya,Kenya,,,,-0.0236,37.9062
-"Korea, South","Korea, South",,,,35.90775700000001,127.766922
+Kiribati,Kiribati,,,,-3.3704,-168.734
+"Korea, North","Korea, North",,,,40.3399,127.5101
+"Korea, South","Korea, South",,,,35.907757,127.766922
 Kosovo,Kosovo,,,,42.602636,20.902977
 Kuwait,Kuwait,,,,29.31166,47.481766
 Kyrgyzstan,Kyrgyzstan,,,,41.20438,74.766098
@@ -370,7 +375,7 @@ Laos,Laos,,,,19.85627,102.495496
 Latvia,Latvia,,,,56.8796,24.6032
 Lebanon,Lebanon,,,,33.8547,35.8623
 Lesotho,Lesotho,,,,-29.61,28.2336
-Liberia,Liberia,,,,6.4280550000000005,-9.429499
+Liberia,Liberia,,,,6.428055,-9.429499
 Libya,Libya,,,,26.3351,17.228331
 Liechtenstein,Liechtenstein,,,,47.14,9.55
 Lithuania,Lithuania,,,,55.1694,23.8813
@@ -378,8 +383,25 @@ Luxembourg,Luxembourg,,,,49.8153,6.1296
 MS Zaandam,MS Zaandam,,,,,
 Madagascar,Madagascar,,,,-18.766947,46.869107
 Malawi,Malawi,,,,-13.2543,34.3015
+"Johor, Malaysia",Malaysia,Johor,,,1.4854,103.7618
+"Kedah, Malaysia",Malaysia,Kedah,,,6.1184,100.3685
+"Kelantan, Malaysia",Malaysia,Kelantan,,,6.1254,102.2381
+"Melaka, Malaysia",Malaysia,Melaka,,,2.1896,102.2501
+"Negeri Sembilan, Malaysia",Malaysia,Negeri Sembilan,,,2.7258,101.9424
+"Pahang, Malaysia",Malaysia,Pahang,,,3.8126,103.3256
+"Perak, Malaysia",Malaysia,Perak,,,4.5921,101.0901
+"Perlis, Malaysia",Malaysia,Perlis,,,6.4449,100.2048
+"Pulau Pinang, Malaysia",Malaysia,Pulau Pinang,,,5.4141,100.3288
+"Sabah, Malaysia",Malaysia,Sabah,,,5.9788,116.0753
+"Sarawak, Malaysia",Malaysia,Sarawak,,,1.5533,110.3592
+"Selangor, Malaysia",Malaysia,Selangor,,,3.0738,101.5183
+"Terengganu, Malaysia",Malaysia,Terengganu,,,5.3117,103.1324
+"Unknown, Malaysia",Malaysia,Unknown,,,,
+"W.P. Kuala Lumpur, Malaysia",Malaysia,W.P. Kuala Lumpur,,,3.139,101.6869
+"W.P. Labuan, Malaysia",Malaysia,W.P. Labuan,,,5.2831,115.2308
+"W.P. Putrajaya, Malaysia",Malaysia,W.P. Putrajaya,,,2.9264,101.6964
 Maldives,Maldives,,,,3.2028,73.2207
-Mali,Mali,,,,17.570692,-3.996166000000001
+Mali,Mali,,,,17.570692,-3.996166
 Malta,Malta,,,,35.9375,14.3754
 Marshall Islands,Marshall Islands,,,,7.1315,171.1845
 Mauritania,Mauritania,,,,21.0079,-10.9408
@@ -389,7 +411,7 @@ Mauritius,Mauritius,,,,-20.348404,57.552152
 "Baja California Sur, Mexico",Mexico,Baja California Sur,,,26.0444,-111.6661
 "Campeche, Mexico",Mexico,Campeche,,,19.8301,-90.5349
 "Chiapas, Mexico",Mexico,Chiapas,,,16.7569,-93.1292
-"Chihuahua, Mexico",Mexico,Chihuahua,,,28.633000000000006,-106.0691
+"Chihuahua, Mexico",Mexico,Chihuahua,,,28.633,-106.0691
 "Ciudad de Mexico, Mexico",Mexico,Ciudad de Mexico,,,19.4326,-99.1332
 "Coahuila, Mexico",Mexico,Coahuila,,,27.0587,-101.7068
 "Colima, Mexico",Mexico,Colima,,,19.1223,-104.0072
@@ -417,54 +439,59 @@ Mauritius,Mauritius,,,,-20.348404,57.552152
 "Veracruz, Mexico",Mexico,Veracruz,,,19.1738,-96.1342
 "Yucatan, Mexico",Mexico,Yucatan,,,20.7099,-89.0943
 "Zacatecas, Mexico",Mexico,Zacatecas,,,22.7709,-102.5832
+Micronesia,Micronesia,,,,7.4256,150.5508
 Moldova,Moldova,,,,47.4116,28.3699
 Monaco,Monaco,,,,43.7333,7.4167
 Mongolia,Mongolia,,,,46.8625,103.8467
-Montenegro,Montenegro,,,,42.708678000000006,19.37439
+Montenegro,Montenegro,,,,42.708678,19.37439
 Morocco,Morocco,,,,31.7917,-7.0926
 Mozambique,Mozambique,,,,-18.665695,35.529562
 Namibia,Namibia,,,,-22.9576,18.4904
+Nauru,Nauru,,,,-0.5228,166.9315
 Nepal,Nepal,,,,28.1667,84.25
 "Aruba, Netherlands",Netherlands,Aruba,,,12.5211,-69.9683
 "Bonaire, Sint Eustatius and Saba, Netherlands",Netherlands,"Bonaire, Sint Eustatius and Saba",,,12.1784,-68.2385
 "Curacao, Netherlands",Netherlands,Curacao,,,12.1696,-68.99
-"Drenthe, Netherlands",Netherlands,Drenthe,,,52.862485,6.618435000000002
+"Drenthe, Netherlands",Netherlands,Drenthe,,,52.862485,6.618435
 "Flevoland, Netherlands",Netherlands,Flevoland,,,52.550383,5.515162
 "Friesland, Netherlands",Netherlands,Friesland,,,53.087337,5.7925
 "Gelderland, Netherlands",Netherlands,Gelderland,,,52.061738,5.939114
 "Groningen, Netherlands",Netherlands,Groningen,,,53.217922,6.741514
 "Limburg, Netherlands",Netherlands,Limburg,,,51.209227,5.93387
 "Noord-Brabant, Netherlands",Netherlands,Noord-Brabant,,,51.561174,5.184942
-"Noord-Holland, Netherlands",Netherlands,Noord-Holland,,,52.60090600000001,4.918688
+"Noord-Holland, Netherlands",Netherlands,Noord-Holland,,,52.600906,4.918688
 "Overijssel, Netherlands",Netherlands,Overijssel,,,52.444558,6.441722
 "Sint Maarten, Netherlands",Netherlands,Sint Maarten,,,18.0425,-63.0548
 "Unknown, Netherlands",Netherlands,Unknown,,,,
 "Utrecht, Netherlands",Netherlands,Utrecht,,,52.084251,5.163824
 "Zeeland, Netherlands",Netherlands,Zeeland,,,51.47936,3.861559
 "Zuid-Holland, Netherlands",Netherlands,Zuid-Holland,,,51.937835,4.462114
+"Cook Islands, New Zealand",New Zealand,Cook Islands,,,-21.2367,-159.7777
+"Niue, New Zealand",New Zealand,Niue,,,-19.0544,-169.8672
 New Zealand,New Zealand,,,,-40.9006,174.886
 Nicaragua,Nicaragua,,,,12.865416,-85.207229
 Niger,Niger,,,,17.607789,8.081666
 Nigeria,Nigeria,,,,9.082,8.6753
 North Macedonia,North Macedonia,,,,41.6086,21.7453
 Norway,Norway,,,,60.472,8.4689
-Oman,Oman,,,,21.512583,55.92325500000001
+Oman,Oman,,,,21.512583,55.923255
 "Azad Jammu and Kashmir, Pakistan",Pakistan,Azad Jammu and Kashmir,,,34.027401,73.947253
 "Balochistan, Pakistan",Pakistan,Balochistan,,,28.328492,65.898403
 "Gilgit-Baltistan, Pakistan",Pakistan,Gilgit-Baltistan,,,35.792146,74.982138
 "Islamabad, Pakistan",Pakistan,Islamabad,,,33.665087,73.121219
 "Khyber Pakhtunkhwa, Pakistan",Pakistan,Khyber Pakhtunkhwa,,,34.485332,72.09169
-"Punjab, Pakistan",Pakistan,Punjab,,,30.811346,72.13913199999998
-"Sindh, Pakistan",Pakistan,Sindh,,,26.009446,68.77680699999999
+"Punjab, Pakistan",Pakistan,Punjab,,,30.811346,72.139132
+"Sindh, Pakistan",Pakistan,Sindh,,,26.009446,68.776807
+Palau,Palau,,,,7.515,134.5825
 Panama,Panama,,,,8.538,-80.7821
 Papua New Guinea,Papua New Guinea,,,,-6.314993,143.95555
 Paraguay,Paraguay,,,,-23.4425,-58.4438
 "Amazonas, Peru",Peru,Amazonas,,,-5.077253,-78.050172
-"Ancash, Peru",Peru,Ancash,,,-9.407125,-77.67179499999997
+"Ancash, Peru",Peru,Ancash,,,-9.407125,-77.671795
 "Apurimac, Peru",Peru,Apurimac,,,-14.027713,-72.975378
 "Arequipa, Peru",Peru,Arequipa,,,-15.843524,-72.475539
 "Ayacucho, Peru",Peru,Ayacucho,,,-14.091648,-74.08344
-"Cajamarca, Peru",Peru,Cajamarca,,,-6.430284,-78.74559599999998
+"Cajamarca, Peru",Peru,Cajamarca,,,-6.430284,-78.745596
 "Callao, Peru",Peru,Callao,,,-11.954609,-77.136042
 "Cusco, Peru",Peru,Cusco,,,-13.191068,-72.153609
 "Huancavelica, Peru",Peru,Huancavelica,,,-13.023888,-75.00277
@@ -473,16 +500,16 @@ Paraguay,Paraguay,,,,-23.4425,-58.4438
 "Junin, Peru",Peru,Junin,,,-11.541783,-74.876968
 "La Libertad, Peru",Peru,La Libertad,,,-7.92139,-78.370238
 "Lambayeque, Peru",Peru,Lambayeque,,,-6.353049,-79.824113
-"Lima, Peru",Peru,Lima,,,-11.766533,-76.60449799999998
+"Lima, Peru",Peru,Lima,,,-11.766533,-76.604498
 "Loreto, Peru",Peru,Loreto,,,-4.124847,-74.424115
-"Madre de Dios, Peru",Peru,Madre de Dios,,,-11.972699,-70.53171999999998
+"Madre de Dios, Peru",Peru,Madre de Dios,,,-11.972699,-70.53172
 "Moquegua, Peru",Peru,Moquegua,,,-16.860271,-70.839046
 "Pasco, Peru",Peru,Pasco,,,-10.39655,-75.307635
 "Piura, Peru",Peru,Piura,,,-5.133361,-80.335861
-"Puno, Peru",Peru,Puno,,,-14.995826999999998,-69.922726
+"Puno, Peru",Peru,Puno,,,-14.995827,-69.922726
 "San Martin, Peru",Peru,San Martin,,,-7.039531,-76.729127
-"Tacna, Peru",Peru,Tacna,,,-17.644160999999997,-70.27756
-"Tumbes, Peru",Peru,Tumbes,,,-3.857496,-80.54525500000003
+"Tacna, Peru",Peru,Tacna,,,-17.644161,-70.27756
+"Tumbes, Peru",Peru,Tumbes,,,-3.857496,-80.545255
 "Ucayali, Peru",Peru,Ucayali,,,-9.621718,-73.444929
 "Unknown, Peru",Peru,Unknown,,,,
 Philippines,Philippines,,,,12.879721,121.774017
@@ -491,32 +518,32 @@ Portugal,Portugal,,,,39.3999,-8.2245
 Qatar,Qatar,,,,25.3548,51.1839
 Romania,Romania,,,,45.9432,24.9668
 "Adygea Republic, Russia",Russia,Adygea Republic,,,44.6939006,40.1520421
-"Altai Krai, Russia",Russia,Altai Krai,,,52.6932243,82.69314240000001
+"Altai Krai, Russia",Russia,Altai Krai,,,52.6932243,82.6931424
 "Altai Republic, Russia",Russia,Altai Republic,,,50.7114101,86.8572186
 "Amur Oblast, Russia",Russia,Amur Oblast,,,52.8032368,128.437295
 "Arkhangelsk Oblast, Russia",Russia,Arkhangelsk Oblast,,,63.5589686,43.1221646
 "Astrakhan Oblast, Russia",Russia,Astrakhan Oblast,,,47.1878186,47.608851
 "Bashkortostan Republic, Russia",Russia,Bashkortostan Republic,,,54.8573563,57.1439682
 "Belgorod Oblast, Russia",Russia,Belgorod Oblast,,,50.7080119,37.5837615
-"Bryansk Oblast, Russia",Russia,Bryansk Oblast,,,52.8873315,33.41585300000001
+"Bryansk Oblast, Russia",Russia,Bryansk Oblast,,,52.8873315,33.415853
 "Buryatia Republic, Russia",Russia,Buryatia Republic,,,52.7182426,109.492143
-"Chechen Republic, Russia",Russia,Chechen Republic,,,43.39761470000001,45.6985005
+"Chechen Republic, Russia",Russia,Chechen Republic,,,43.3976147,45.6985005
 "Chelyabinsk Oblast, Russia",Russia,Chelyabinsk Oblast,,,54.4223954,61.1865846
 "Chukotka Autonomous Okrug, Russia",Russia,Chukotka Autonomous Okrug,,,66.0006475,169.4900869
 "Chuvashia Republic, Russia",Russia,Chuvashia Republic,,,55.4259922,47.0849429
-"Dagestan Republic, Russia",Russia,Dagestan Republic,,,43.05749160000001,47.1332224
+"Dagestan Republic, Russia",Russia,Dagestan Republic,,,43.0574916,47.1332224
 "Ingushetia Republic, Russia",Russia,Ingushetia Republic,,,43.11542075,45.01713552
 "Irkutsk Oblast, Russia",Russia,Irkutsk Oblast,,,56.6370122,104.719221
-"Ivanovo Oblast, Russia",Russia,Ivanovo Oblast,,,56.9167446,41.43521370000001
-"Jewish Autonomous Okrug, Russia",Russia,Jewish Autonomous Okrug,,,48.57527615,132.66307460000002
+"Ivanovo Oblast, Russia",Russia,Ivanovo Oblast,,,56.9167446,41.4352137
+"Jewish Autonomous Okrug, Russia",Russia,Jewish Autonomous Okrug,,,48.57527615,132.6630746
 "Kabardino-Balkarian Republic, Russia",Russia,Kabardino-Balkarian Republic,,,43.4806048,43.5978976
 "Kaliningrad Oblast, Russia",Russia,Kaliningrad Oblast,,,54.7293041,21.1489473
 "Kalmykia Republic, Russia",Russia,Kalmykia Republic,,,46.2313018,45.3275745
 "Kaluga Oblast, Russia",Russia,Kaluga Oblast,,,54.4382773,35.5272854
-"Kamchatka Krai, Russia",Russia,Kamchatka Krai,,,57.1914882,160.03838190000005
+"Kamchatka Krai, Russia",Russia,Kamchatka Krai,,,57.1914882,160.0383819
 "Karachay-Cherkess Republic, Russia",Russia,Karachay-Cherkess Republic,,,43.7368326,41.7267991
-"Karelia Republic, Russia",Russia,Karelia Republic,,,62.61940309999999,33.4920267
-"Kemerovo Oblast, Russia",Russia,Kemerovo Oblast,,,54.53357809999999,87.342861
+"Karelia Republic, Russia",Russia,Karelia Republic,,,62.6194031,33.4920267
+"Kemerovo Oblast, Russia",Russia,Kemerovo Oblast,,,54.5335781,87.342861
 "Khabarovsk Krai, Russia",Russia,Khabarovsk Krai,,,51.6312684,136.121524
 "Khakassia Republic, Russia",Russia,Khakassia Republic,,,53.72258845,91.44293627
 "Khanty-Mansi Autonomous Okrug, Russia",Russia,Khanty-Mansi Autonomous Okrug,,,61.0259025,69.0982628
@@ -533,45 +560,45 @@ Romania,Romania,,,,45.9432,24.9668
 "Mari El Republic, Russia",Russia,Mari El Republic,,,56.5767504,47.8817512
 "Mordovia Republic, Russia",Russia,Mordovia Republic,,,54.4419829,44.4661144
 "Moscow, Russia",Russia,Moscow,,,55.7504461,37.6174943
-"Moscow Oblast, Russia",Russia,Moscow Oblast,,,55.50431579999999,38.0353929
-"Murmansk Oblast, Russia",Russia,Murmansk Oblast,,,68.00004179999999,33.9999151
+"Moscow Oblast, Russia",Russia,Moscow Oblast,,,55.5043158,38.0353929
+"Murmansk Oblast, Russia",Russia,Murmansk Oblast,,,68.0000418,33.9999151
 "Nenets Autonomous Okrug, Russia",Russia,Nenets Autonomous Okrug,,,68.27557185,57.1686375
-"Nizhny Novgorod Oblast, Russia",Russia,Nizhny Novgorod Oblast,,,55.47180329999999,44.0911594
-"North Ossetia - Alania Republic, Russia",Russia,North Ossetia - Alania Republic,,,42.79336110000001,44.6324493
+"Nizhny Novgorod Oblast, Russia",Russia,Nizhny Novgorod Oblast,,,55.4718033,44.0911594
+"North Ossetia - Alania Republic, Russia",Russia,North Ossetia - Alania Republic,,,42.7933611,44.6324493
 "Novgorod Oblast, Russia",Russia,Novgorod Oblast,,,58.2843833,32.5169757
-"Novosibirsk Oblast, Russia",Russia,Novosibirsk Oblast,,,54.9720169,79.48139240000002
-"Omsk Oblast, Russia",Russia,Omsk Oblast,,,56.09352629999999,73.5099936
-"Orel Oblast, Russia",Russia,Orel Oblast,,,52.96854329999999,36.0692477
-"Orenburg Oblast, Russia",Russia,Orenburg Oblast,,,52.02692620000001,54.7276647
-"Penza Oblast, Russia",Russia,Penza Oblast,,,53.1655415,44.78791810000001
+"Novosibirsk Oblast, Russia",Russia,Novosibirsk Oblast,,,54.9720169,79.4813924
+"Omsk Oblast, Russia",Russia,Omsk Oblast,,,56.0935263,73.5099936
+"Orel Oblast, Russia",Russia,Orel Oblast,,,52.9685433,36.0692477
+"Orenburg Oblast, Russia",Russia,Orenburg Oblast,,,52.0269262,54.7276647
+"Penza Oblast, Russia",Russia,Penza Oblast,,,53.1655415,44.7879181
 "Perm Krai, Russia",Russia,Perm Krai,,,58.5951603,56.3159546
 "Primorsky Krai, Russia",Russia,Primorsky Krai,,,45.0819456,134.726645
 "Pskov Oblast, Russia",Russia,Pskov Oblast,,,57.5358729,28.8586826
 "Rostov Oblast, Russia",Russia,Rostov Oblast,,,47.6222451,40.7957942
-"Ryazan Oblast, Russia",Russia,Ryazan Oblast,,,54.42267320000001,40.57052460000001
-"Saint Petersburg, Russia",Russia,Saint Petersburg,,,59.9606739,30.158655100000004
+"Ryazan Oblast, Russia",Russia,Ryazan Oblast,,,54.4226732,40.5705246
+"Saint Petersburg, Russia",Russia,Saint Petersburg,,,59.9606739,30.1586551
 "Sakha (Yakutiya) Republic, Russia",Russia,Sakha (Yakutiya) Republic,,,66.941626,129.642371
 "Sakhalin Oblast, Russia",Russia,Sakhalin Oblast,,,49.7219665,143.448533
 "Samara Oblast, Russia",Russia,Samara Oblast,,,53.2128813,50.8914633
-"Saratov Oblast, Russia",Russia,Saratov Oblast,,,51.6520555,46.86319520000001
-"Smolensk Oblast, Russia",Russia,Smolensk Oblast,,,55.03434960000001,33.0192065
-"Stavropol Krai, Russia",Russia,Stavropol Krai,,,44.86325770000001,43.4406913
+"Saratov Oblast, Russia",Russia,Saratov Oblast,,,51.6520555,46.8631952
+"Smolensk Oblast, Russia",Russia,Smolensk Oblast,,,55.0343496,33.0192065
+"Stavropol Krai, Russia",Russia,Stavropol Krai,,,44.8632577,43.4406913
 "Sverdlovsk Oblast, Russia",Russia,Sverdlovsk Oblast,,,58.6414755,61.8021546
 "Tambov Oblast, Russia",Russia,Tambov Oblast,,,52.9019574,41.3578918
 "Tatarstan Republic, Russia",Russia,Tatarstan Republic,,,55.7648572,52.43104273
-"Tomsk Oblast, Russia",Russia,Tomsk Oblast,,,58.6124279,82.04753149999998
+"Tomsk Oblast, Russia",Russia,Tomsk Oblast,,,58.6124279,82.0475315
 "Tula Oblast, Russia",Russia,Tula Oblast,,,53.9570701,37.3690909
-"Tver Oblast, Russia",Russia,Tver Oblast,,,57.1134475,35.174442799999994
-"Tyumen Oblast, Russia",Russia,Tyumen Oblast,,,58.8206488,70.36588370000001
+"Tver Oblast, Russia",Russia,Tver Oblast,,,57.1134475,35.1744428
+"Tyumen Oblast, Russia",Russia,Tyumen Oblast,,,58.8206488,70.3658837
 "Tyva Republic, Russia",Russia,Tyva Republic,,,51.4017149,93.8582593
-"Udmurt Republic, Russia",Russia,Udmurt Republic,,,57.1961165,52.69598320000001
+"Udmurt Republic, Russia",Russia,Udmurt Republic,,,57.1961165,52.6959832
 "Ulyanovsk Oblast, Russia",Russia,Ulyanovsk Oblast,,,54.1463177,47.2324921
 "Vladimir Oblast, Russia",Russia,Vladimir Oblast,,,56.0503336,40.6561633
-"Volgograd Oblast, Russia",Russia,Volgograd Oblast,,,49.6048339,44.29035820000001
+"Volgograd Oblast, Russia",Russia,Volgograd Oblast,,,49.6048339,44.2903582
 "Vologda Oblast, Russia",Russia,Vologda Oblast,,,60.0391461,43.1215213
-"Voronezh Oblast, Russia",Russia,Voronezh Oblast,,,50.9800393,40.15065070000001
+"Voronezh Oblast, Russia",Russia,Voronezh Oblast,,,50.9800393,40.1506507
 "Yamalo-Nenets Autonomous Okrug, Russia",Russia,Yamalo-Nenets Autonomous Okrug,,,67.1471631,74.3415488
-"Yaroslavl Oblast, Russia",Russia,Yaroslavl Oblast,,,57.77819760000001,39.0021095
+"Yaroslavl Oblast, Russia",Russia,Yaroslavl Oblast,,,57.7781976,39.0021095
 "Zabaykalsky Krai, Russia",Russia,Zabaykalsky Krai,,,52.248521,115.956325
 Rwanda,Rwanda,,,,-1.9403,29.8739
 Saint Kitts and Nevis,Saint Kitts and Nevis,,,,17.357822,-62.782998
@@ -584,14 +611,14 @@ Saudi Arabia,Saudi Arabia,,,,23.885942,45.079162
 Senegal,Senegal,,,,14.4974,-14.4524
 Serbia,Serbia,,,,44.0165,21.0059
 Seychelles,Seychelles,,,,-4.6796,55.492
-Sierra Leone,Sierra Leone,,,,8.460555000000001,-11.779889
+Sierra Leone,Sierra Leone,,,,8.460555,-11.779889
 Singapore,Singapore,,,,1.2833,103.8333
 Slovakia,Slovakia,,,,48.669,19.699
 Slovenia,Slovenia,,,,46.1512,14.9955
 Solomon Islands,Solomon Islands,,,,-9.6457,160.1562
 Somalia,Somalia,,,,5.152149,46.199616
 South Africa,South Africa,,,,-30.5595,22.9375
-South Sudan,South Sudan,,,,6.877000000000002,31.307
+South Sudan,South Sudan,,,,6.877,31.307
 "Andalusia, Spain",Spain,Andalusia,,,37.5443,-4.7278
 "Aragon, Spain",Spain,Aragon,,,41.5976,-0.9057
 "Asturias, Spain",Spain,Asturias,,,43.3614,-5.8593
@@ -612,8 +639,9 @@ South Sudan,South Sudan,,,,6.877000000000002,31.307
 "Navarra, Spain",Spain,Navarra,,,42.6954,-1.6761
 "Pais Vasco, Spain",Spain,Pais Vasco,,,42.9896,-2.6189
 "Unknown, Spain",Spain,Unknown,,,,
-Sri Lanka,Sri Lanka,,,,7.873054,80.77179699999998
+Sri Lanka,Sri Lanka,,,,7.873054,80.771797
 Sudan,Sudan,,,,12.8628,30.2176
+Summer Olympics 2020,Summer Olympics 2020,,,,35.6491,139.7737
 Suriname,Suriname,,,,3.9193,-56.0278
 "Blekinge, Sweden",Sweden,Blekinge,,,56.2784,15.018
 "Dalarna, Sweden",Sweden,Dalarna,,,61.0917,14.6664
@@ -637,20 +665,22 @@ Suriname,Suriname,,,,3.9193,-56.0278
 "Vastmanland, Sweden",Sweden,Vastmanland,,,59.6714,16.2159
 "Vastra Gotaland, Sweden",Sweden,Vastra Gotaland,,,58.2528,13.0596
 Switzerland,Switzerland,,,,46.8182,8.2275
-Syria,Syria,,,,34.802075,38.99681500000001
+Syria,Syria,,,,34.802075,38.996815
 Taiwan*,Taiwan*,,,,23.7,121.0
 Tajikistan,Tajikistan,,,,38.861,71.2761
 Tanzania,Tanzania,,,,-6.369028,34.888822
 Thailand,Thailand,,,,15.870032,100.992541
 Timor-Leste,Timor-Leste,,,,-8.874217,125.727539
 Togo,Togo,,,,8.6195,0.8248
+Tonga,Tonga,,,,-21.179,-175.1982
 Trinidad and Tobago,Trinidad and Tobago,,,,10.6918,-61.2225
 Tunisia,Tunisia,,,,33.886917,9.537499
 Turkey,Turkey,,,,38.9637,35.2433
+Tuvalu,Tuvalu,,,,-7.1095,177.6493
 "Autauga, Alabama, US",US,Alabama,Autauga,1001,32.53952745,-86.64408227
 "Baldwin, Alabama, US",US,Alabama,Baldwin,1003,30.72774991,-87.72207058
 "Barbour, Alabama, US",US,Alabama,Barbour,1005,31.868263,-85.3871286
-"Bibb, Alabama, US",US,Alabama,Bibb,1007,32.99642064,-87.12511459999997
+"Bibb, Alabama, US",US,Alabama,Bibb,1007,32.99642064,-87.1251146
 "Blount, Alabama, US",US,Alabama,Blount,1009,33.98210918,-86.56790593
 "Bullock, Alabama, US",US,Alabama,Bullock,1011,32.10030533,-85.71265535
 "Butler, Alabama, US",US,Alabama,Butler,1013,31.75300095,-86.68057478
@@ -658,7 +688,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Chambers, Alabama, US",US,Alabama,Chambers,1017,32.91360079,-85.39072749
 "Cherokee, Alabama, US",US,Alabama,Cherokee,1019,34.17805983,-85.60638968
 "Chilton, Alabama, US",US,Alabama,Chilton,1021,32.85044126,-86.7173256
-"Choctaw, Alabama, US",US,Alabama,Choctaw,1023,32.02227341,-88.26564429999998
+"Choctaw, Alabama, US",US,Alabama,Choctaw,1023,32.02227341,-88.2656443
 "Clarke, Alabama, US",US,Alabama,Clarke,1025,31.68099859,-87.83548597
 "Clay, Alabama, US",US,Alabama,Clay,1027,33.26984193,-85.85836077
 "Cleburne, Alabama, US",US,Alabama,Cleburne,1029,33.67679204,-85.52005899
@@ -670,7 +700,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Crenshaw, Alabama, US",US,Alabama,Crenshaw,1041,31.72941803,-86.31593104
 "Cullman, Alabama, US",US,Alabama,Cullman,1043,34.13020303,-86.86888037
 "Dale, Alabama, US",US,Alabama,Dale,1045,31.43037123,-85.61095742
-"Dallas, Alabama, US",US,Alabama,Dallas,1047,32.32688101,-87.10866709999998
+"Dallas, Alabama, US",US,Alabama,Dallas,1047,32.32688101,-87.1086671
 "DeKalb, Alabama, US",US,Alabama,DeKalb,1049,34.45946862,-85.80782906
 "Elmore, Alabama, US",US,Alabama,Elmore,1051,32.59785413,-86.14415284
 "Escambia, Alabama, US",US,Alabama,Escambia,1053,31.1256789,-87.15918694
@@ -683,7 +713,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Henry, Alabama, US",US,Alabama,Henry,1067,31.51148016,-85.24267944
 "Houston, Alabama, US",US,Alabama,Houston,1069,31.15197924,-85.29939599
 "Jackson, Alabama, US",US,Alabama,Jackson,1071,34.78144169,-85.99750489
-"Jefferson, Alabama, US",US,Alabama,Jefferson,1073,33.55554728,-86.89506300000002
+"Jefferson, Alabama, US",US,Alabama,Jefferson,1073,33.55554728,-86.895063
 "Lamar, Alabama, US",US,Alabama,Lamar,1075,33.77995024,-88.09668032
 "Lauderdale, Alabama, US",US,Alabama,Lauderdale,1077,34.90171875,-87.65624729
 "Lawrence, Alabama, US",US,Alabama,Lawrence,1079,34.52041498,-87.31069453
@@ -718,19 +748,21 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Winston, Alabama, US",US,Alabama,Winston,1133,34.15030532,-87.37325922
 "Aleutians East, Alaska, US",US,Alaska,Aleutians East,2013,55.32222414,-161.9722021
 "Aleutians West, Alaska, US",US,Alaska,Aleutians West,2016,52.3233,-174.1596
-"Anchorage, Alaska, US",US,Alaska,Anchorage,2020,61.14998174,-149.14269860000005
+"Anchorage, Alaska, US",US,Alaska,Anchorage,2020,61.14998174,-149.1426986
 "Bethel, Alaska, US",US,Alaska,Bethel,2050,60.90980451,-159.8561831
 "Bristol Bay, Alaska, US",US,Alaska,Bristol Bay,2060,58.74513976,-156.701064
-"Bristol Bay plus Lake and Peninsula, Alaska, US",US,Alaska,Bristol Bay plus Lake and Peninsula,2164,58.62403337,-156.21405890000003
+"Bristol Bay plus Lake and Peninsula, Alaska, US",US,Alaska,Bristol Bay plus Lake and Peninsula,2164,58.62403337,-156.2140589
+"Chugach, Alaska, US",US,Alaska,Chugach,2063,61.16666,-149.9
+"Copper River, Alaska, US",US,Alaska,Copper River,2066,60.3886,-162.8905196
 "Denali, Alaska, US",US,Alaska,Denali,2068,63.67264044,-150.0076108
-"Dillingham, Alaska, US",US,Alaska,Dillingham,2070,59.79603738,-158.23819419999995
+"Dillingham, Alaska, US",US,Alaska,Dillingham,2070,59.79603738,-158.2381942
 "Fairbanks North Star, Alaska, US",US,Alaska,Fairbanks North Star,2090,64.80726247,-146.5692662
 "Haines, Alaska, US",US,Alaska,Haines,2100,59.09893571,-135.4679843
 "Juneau, Alaska, US",US,Alaska,Juneau,2110,58.45031811,-134.200436
-"Kenai Peninsula, Alaska, US",US,Alaska,Kenai Peninsula,2122,60.24429722,-151.53888840000005
+"Kenai Peninsula, Alaska, US",US,Alaska,Kenai Peninsula,2122,60.24429722,-151.5388884
 "Ketchikan Gateway, Alaska, US",US,Alaska,Ketchikan Gateway,2130,55.57445008,-130.975561
 "Kodiak Island, Alaska, US",US,Alaska,Kodiak Island,2150,57.65529415,-153.7493579
-"Kusilvak, Alaska, US",US,Alaska,Kusilvak,2158,62.15429159999999,-163.39678830000005
+"Kusilvak, Alaska, US",US,Alaska,Kusilvak,2158,62.1542916,-163.3967883
 "Matanuska-Susitna, Alaska, US",US,Alaska,Matanuska-Susitna,2170,62.31305045,-149.5741743
 "Nome, Alaska, US",US,Alaska,Nome,2180,64.90320724,-164.0353804
 "North Slope, Alaska, US",US,Alaska,North Slope,2185,69.31479216,-153.4836093
@@ -742,9 +774,10 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Southeast Fairbanks, Alaska, US",US,Alaska,Southeast Fairbanks,2240,63.87692095,-143.2127643
 "Unassigned, Alaska, US",US,Alaska,Unassigned,90002,,
 "Valdez-Cordova, Alaska, US",US,Alaska,Valdez-Cordova,2261,61.47502768,-144.7126799
-"Wrangell, Alaska, US",US,Alaska,Wrangell,2275,56.3202004,-132.05837309999998
-"Yakutat, Alaska, US",US,Alaska,Yakutat,2282,59.8909808,-140.36014509999998
+"Wrangell, Alaska, US",US,Alaska,Wrangell,2275,56.3202004,-132.0583731
+"Yakutat, Alaska, US",US,Alaska,Yakutat,2282,59.8909808,-140.3601451
 "Yukon-Koyukuk, Alaska, US",US,Alaska,Yukon-Koyukuk,2290,65.50815459,-151.3907387
+"American Samoa, US",US,American Samoa,,60,-14.271,-170.132
 "Apache, Arizona, US",US,Arizona,Apache,4001,35.39465006,-109.4892383
 "Cochise, Arizona, US",US,Arizona,Cochise,4003,31.87934684,-109.7516088
 "Coconino, Arizona, US",US,Arizona,Coconino,4005,35.83883429,-111.7707178
@@ -761,7 +794,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Santa Cruz, Arizona, US",US,Arizona,Santa Cruz,4023,31.52508998,-110.8479088
 "Unassigned, Arizona, US",US,Arizona,Unassigned,90004,,
 "Yavapai, Arizona, US",US,Arizona,Yavapai,4025,34.59933926,-112.5538588
-"Yuma, Arizona, US",US,Arizona,Yuma,4027,32.76895712,-113.90666740000002
+"Yuma, Arizona, US",US,Arizona,Yuma,4027,32.76895712,-113.9066674
 "Arkansas, Arkansas, US",US,Arkansas,Arkansas,5001,34.29145151,-91.37277296
 "Ashley, Arkansas, US",US,Arkansas,Ashley,5003,33.19153461,-91.7698471
 "Baxter, Arkansas, US",US,Arkansas,Baxter,5005,36.28784385,-92.33782872
@@ -769,7 +802,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Boone, Arkansas, US",US,Arkansas,Boone,5009,36.3084504,-93.09374925
 "Bradley, Arkansas, US",US,Arkansas,Bradley,5011,33.46755808,-92.15980837
 "Calhoun, Arkansas, US",US,Arkansas,Calhoun,5013,33.55598792,-92.49974403
-"Carroll, Arkansas, US",US,Arkansas,Carroll,5015,36.34038560000001,-93.54270261
+"Carroll, Arkansas, US",US,Arkansas,Carroll,5015,36.3403856,-93.54270261
 "Chicot, Arkansas, US",US,Arkansas,Chicot,5017,33.26458973,-91.29539209
 "Clark, Arkansas, US",US,Arkansas,Clark,5019,34.04613432,-93.17484713
 "Clay, Arkansas, US",US,Arkansas,Clay,5021,36.36826212,-90.4148172
@@ -789,7 +822,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Fulton, Arkansas, US",US,Arkansas,Fulton,5049,36.38177105,-91.81729127
 "Garland, Arkansas, US",US,Arkansas,Garland,5051,34.57692074,-93.14921604
 "Grant, Arkansas, US",US,Arkansas,Grant,5053,34.29017991,-92.42320562
-"Greene, Arkansas, US",US,Arkansas,Greene,5055,36.11735460000001,-90.55832668
+"Greene, Arkansas, US",US,Arkansas,Greene,5055,36.1173546,-90.55832668
 "Hempstead, Arkansas, US",US,Arkansas,Hempstead,5057,33.73325583,-93.66935133
 "Hot Spring, Arkansas, US",US,Arkansas,Hot Spring,5059,34.31709259,-92.95396325
 "Howard, Arkansas, US",US,Arkansas,Howard,5061,34.09007427,-93.9934871
@@ -808,7 +841,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Madison, Arkansas, US",US,Arkansas,Madison,5087,36.01038185,-93.72524943
 "Marion, Arkansas, US",US,Arkansas,Marion,5089,36.26844485,-92.68451899
 "Miller, Arkansas, US",US,Arkansas,Miller,5091,33.31403423,-93.89285258
-"Mississippi, Arkansas, US",US,Arkansas,Mississippi,5093,35.76271485,-90.05194370000002
+"Mississippi, Arkansas, US",US,Arkansas,Mississippi,5093,35.76271485,-90.0519437
 "Monroe, Arkansas, US",US,Arkansas,Monroe,5095,34.6815935,-91.20540287
 "Montgomery, Arkansas, US",US,Arkansas,Montgomery,5097,34.53704874,-93.65824478
 "Nevada, Arkansas, US",US,Arkansas,Nevada,5099,33.66340119,-93.30632432
@@ -851,13 +884,13 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Glenn, California, US",US,California,Glenn,6021,39.59875897,-122.3938452
 "Humboldt, California, US",US,California,Humboldt,6023,40.69923009,-123.876044
 "Imperial, California, US",US,California,Imperial,6025,33.0393082,-115.3669042
-"Inyo, California, US",US,California,Inyo,6027,36.51112084,-117.41119779999998
+"Inyo, California, US",US,California,Inyo,6027,36.51112084,-117.4111978
 "Kern, California, US",US,California,Kern,6029,35.34329425,-118.7277796
 "Kings, California, US",US,California,Kings,6031,36.07409056,-119.8159973
 "Lake, California, US",US,California,Lake,6033,39.10124298,-122.7536244
-"Lassen, California, US",US,California,Lassen,6035,40.67311306,-120.59350990000002
+"Lassen, California, US",US,California,Lassen,6035,40.67311306,-120.5935099
 "Los Angeles, California, US",US,California,Los Angeles,6037,34.30828379,-118.2282411
-"Madera, California, US",US,California,Madera,6039,37.21513971,-119.76655890000002
+"Madera, California, US",US,California,Madera,6039,37.21513971,-119.7665589
 "Marin, California, US",US,California,Marin,6041,38.07122463,-122.7210631
 "Mariposa, California, US",US,California,Mariposa,6043,37.57978556,-119.9073334
 "Mendocino, California, US",US,California,Mendocino,6045,39.4381191,-123.3911313
@@ -867,7 +900,8 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Monterey, California, US",US,California,Monterey,6053,36.21862405,-121.2413397
 "Napa, California, US",US,California,Napa,6055,38.50735751,-122.332839
 "Nevada, California, US",US,California,Nevada,6057,39.30394768,-120.7627281
-"Orange, California, US",US,California,Orange,6059,33.70147516,-117.76459979999998
+"Orange, California, US",US,California,Orange,6059,33.70147516,-117.7645998
+"Out of CA, California, US",US,California,Out of CA,80006,,
 "Placer, California, US",US,California,Placer,6061,39.06167234,-120.7240569
 "Plumas, California, US",US,California,Plumas,6063,40.00355989,-120.8395236
 "Riverside, California, US",US,California,Riverside,6065,33.74314981,-115.9933578
@@ -878,19 +912,19 @@ Turkey,Turkey,,,,38.9637,35.2433
 "San Francisco, California, US",US,California,San Francisco,6075,37.75215114,-122.4385672
 "San Joaquin, California, US",US,California,San Joaquin,6077,37.93433732,-121.2730061
 "San Luis Obispo, California, US",US,California,San Luis Obispo,6079,35.38822029,-120.4039028
-"San Mateo, California, US",US,California,San Mateo,6081,37.4228808,-122.32755459999998
+"San Mateo, California, US",US,California,San Mateo,6081,37.4228808,-122.3275546
 "Santa Barbara, California, US",US,California,Santa Barbara,6083,34.65329488,-120.0188492
 "Santa Clara, California, US",US,California,Santa Clara,6085,37.23104908,-121.6970462
 "Santa Cruz, California, US",US,California,Santa Cruz,6087,37.05580291,-122.0066524
 "Shasta, California, US",US,California,Shasta,6089,40.76391419,-122.0396884
-"Sierra, California, US",US,California,Sierra,6091,39.57713498,-120.52007009999998
+"Sierra, California, US",US,California,Sierra,6091,39.57713498,-120.5200701
 "Siskiyou, California, US",US,California,Siskiyou,6093,41.59198861,-122.5407434
 "Solano, California, US",US,California,Solano,6095,38.26827353,-121.9357113
 "Sonoma, California, US",US,California,Sonoma,6097,38.52746429,-122.8862506
 "Stanislaus, California, US",US,California,Stanislaus,6099,37.55862499,-120.9970722
 "Sutter, California, US",US,California,Sutter,6101,39.03417539,-121.6945899
 "Tehama, California, US",US,California,Tehama,6103,40.12570935,-122.2370171
-"Trinity, California, US",US,California,Trinity,6105,40.64917670000001,-123.114713
+"Trinity, California, US",US,California,Trinity,6105,40.6491767,-123.114713
 "Tulare, California, US",US,California,Tulare,6107,36.22026558,-118.8020203
 "Tuolumne, California, US",US,California,Tuolumne,6109,38.02644018,-119.9525093
 "Unassigned, California, US",US,California,Unassigned,90006,,
@@ -905,10 +939,10 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Bent, Colorado, US",US,Colorado,Bent,8011,37.95474293,-103.0720195
 "Boulder, Colorado, US",US,Colorado,Boulder,8013,40.09313619,-105.3546767
 "Broomfield, Colorado, US",US,Colorado,Broomfield,8014,39.95998787,-105.0566324
-"Chaffee, Colorado, US",US,Colorado,Chaffee,8015,38.74745778,-106.19265729999998
+"Chaffee, Colorado, US",US,Colorado,Chaffee,8015,38.74745778,-106.1926573
 "Cheyenne, Colorado, US",US,Colorado,Cheyenne,8017,38.82777431,-102.6032558
 "Clear Creek, Colorado, US",US,Colorado,Clear Creek,8019,39.68864463,-105.6463118
-"Conejos, Colorado, US",US,Colorado,Conejos,8021,37.201606,-106.19174879999998
+"Conejos, Colorado, US",US,Colorado,Conejos,8021,37.201606,-106.1917488
 "Costilla, Colorado, US",US,Colorado,Costilla,8023,37.27732493,-105.4276548
 "Crowley, Colorado, US",US,Colorado,Crowley,8025,38.32608609,-103.7844965
 "Custer, Colorado, US",US,Colorado,Custer,8027,38.10883162,-105.3683478
@@ -926,7 +960,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Gunnison, Colorado, US",US,Colorado,Gunnison,8051,38.66611652,-107.0320729
 "Hinsdale, Colorado, US",US,Colorado,Hinsdale,8053,37.82247444,-107.3004345
 "Huerfano, Colorado, US",US,Colorado,Huerfano,8055,37.68473101,-104.9612585
-"Jackson, Colorado, US",US,Colorado,Jackson,8057,40.66593870000001,-106.3408905
+"Jackson, Colorado, US",US,Colorado,Jackson,8057,40.6659387,-106.3408905
 "Jefferson, Colorado, US",US,Colorado,Jefferson,8059,39.58635604,-105.2517692
 "Kiowa, Colorado, US",US,Colorado,Kiowa,8061,38.43260896,-102.7392145
 "Kit Carson, Colorado, US",US,Colorado,Kit Carson,8063,39.30497777,-102.6022199
@@ -940,8 +974,8 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Mineral, Colorado, US",US,Colorado,Mineral,8079,37.66954283,-106.9281698
 "Moffat, Colorado, US",US,Colorado,Moffat,8081,40.61810999,-108.2070876
 "Montezuma, Colorado, US",US,Colorado,Montezuma,8083,37.33859579,-108.5958857
-"Montrose, Colorado, US",US,Colorado,Montrose,8085,38.40214114,-108.26390220000002
-"Morgan, Colorado, US",US,Colorado,Morgan,8087,40.26279810000001,-103.8093302
+"Montrose, Colorado, US",US,Colorado,Montrose,8085,38.40214114,-108.2639022
+"Morgan, Colorado, US",US,Colorado,Morgan,8087,40.2627981,-103.8093302
 "Otero, Colorado, US",US,Colorado,Otero,8089,37.9014485,-103.7173385
 "Ouray, Colorado, US",US,Colorado,Ouray,8091,38.14717457,-107.7675136
 "Out of CO, Colorado, US",US,Colorado,Out of CO,80008,,
@@ -954,7 +988,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Rio Grande, Colorado, US",US,Colorado,Rio Grande,8105,37.5836865,-106.3847838
 "Routt, Colorado, US",US,Colorado,Routt,8107,40.48596505,-106.9905548
 "Saguache, Colorado, US",US,Colorado,Saguache,8109,38.08054629,-106.282466
-"San Juan, Colorado, US",US,Colorado,San Juan,8111,37.76248981,-107.67632890000002
+"San Juan, Colorado, US",US,Colorado,San Juan,8111,37.76248981,-107.6763289
 "San Miguel, Colorado, US",US,Colorado,San Miguel,8113,38.00450883,-108.4020725
 "Sedgwick, Colorado, US",US,Colorado,Sedgwick,8115,40.87595412,-102.3519227
 "Summit, Colorado, US",US,Colorado,Summit,8117,39.63803232,-106.1150762
@@ -999,7 +1033,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Gadsden, Florida, US",US,Florida,Gadsden,12039,30.57796289,-84.61915825
 "Gilchrist, Florida, US",US,Florida,Gilchrist,12041,29.72856978,-82.79880657
 "Glades, Florida, US",US,Florida,Glades,12043,26.95635849,-81.18996211
-"Gulf, Florida, US",US,Florida,Gulf,12045,29.93543004,-85.24270990000002
+"Gulf, Florida, US",US,Florida,Gulf,12045,29.93543004,-85.2427099
 "Hamilton, Florida, US",US,Florida,Hamilton,12047,30.49673973,-82.94998918
 "Hardee, Florida, US",US,Florida,Hardee,12049,27.49293939,-81.80956574
 "Hendry, Florida, US",US,Florida,Hendry,12051,26.55386945,-81.16469006
@@ -1024,7 +1058,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Monroe, Florida, US",US,Florida,Monroe,12087,25.20904673,-81.07812416
 "Nassau, Florida, US",US,Florida,Nassau,12089,30.61037141,-81.80297522
 "Okaloosa, Florida, US",US,Florida,Okaloosa,12091,30.69143028,-86.59267105
-"Okeechobee, Florida, US",US,Florida,Okeechobee,12093,27.386336199999995,-80.88944347
+"Okeechobee, Florida, US",US,Florida,Okeechobee,12093,27.3863362,-80.88944347
 "Orange, Florida, US",US,Florida,Orange,12095,28.51367621,-81.31799498
 "Osceola, Florida, US",US,Florida,Osceola,12097,28.06312234,-81.14882926
 "Palm Beach, Florida, US",US,Florida,Palm Beach,12099,26.64676272,-80.46536002
@@ -1032,13 +1066,13 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Pinellas, Florida, US",US,Florida,Pinellas,12103,27.93130349,-82.72239666
 "Polk, Florida, US",US,Florida,Polk,12105,27.95027105,-81.69732947
 "Putnam, Florida, US",US,Florida,Putnam,12107,29.60779729,-81.74230285
-"Santa Rosa, Florida, US",US,Florida,Santa Rosa,12113,30.693414500000006,-87.02458128
+"Santa Rosa, Florida, US",US,Florida,Santa Rosa,12113,30.6934145,-87.02458128
 "Sarasota, Florida, US",US,Florida,Sarasota,12115,27.18546175,-82.33174248
 "Seminole, Florida, US",US,Florida,Seminole,12117,28.7158582,-81.24060348
 "St. Johns, Florida, US",US,Florida,St. Johns,12109,29.90096506,-81.43589967
 "St. Lucie, Florida, US",US,Florida,St. Lucie,12111,27.37763908,-80.47106649
 "Sumter, Florida, US",US,Florida,Sumter,12119,28.70181754,-82.0794267
-"Suwannee, Florida, US",US,Florida,Suwannee,12121,30.19746066,-82.99099670000003
+"Suwannee, Florida, US",US,Florida,Suwannee,12121,30.19746066,-82.9909967
 "Taylor, Florida, US",US,Florida,Taylor,12123,30.04848048,-83.60445406
 "Unassigned, Florida, US",US,Florida,Unassigned,90012,,
 "Union, Florida, US",US,Florida,Union,12125,30.04412971,-82.37497443
@@ -1055,7 +1089,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Barrow, Georgia, US",US,Georgia,Barrow,13013,33.99148694,-83.71436292
 "Bartow, Georgia, US",US,Georgia,Bartow,13015,34.23732119,-84.83887523
 "Ben Hill, Georgia, US",US,Georgia,Ben Hill,13017,31.76095874,-83.22145359
-"Berrien, Georgia, US",US,Georgia,Berrien,13019,31.27590016,-83.22529920000002
+"Berrien, Georgia, US",US,Georgia,Berrien,13019,31.27590016,-83.2252992
 "Bibb, Georgia, US",US,Georgia,Bibb,13021,32.80904227,-83.70489165
 "Bleckley, Georgia, US",US,Georgia,Bleckley,13023,32.43829035,-83.33035166
 "Brantley, Georgia, US",US,Georgia,Brantley,13025,31.19576557,-81.97743999
@@ -1063,7 +1097,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Bryan, Georgia, US",US,Georgia,Bryan,13029,32.00979311,-81.44002948
 "Bulloch, Georgia, US",US,Georgia,Bulloch,13031,32.39577406,-81.74811421
 "Burke, Georgia, US",US,Georgia,Burke,13033,33.05917989,-81.99928721
-"Butts, Georgia, US",US,Georgia,Butts,13035,33.283094500000004,-83.95435040000002
+"Butts, Georgia, US",US,Georgia,Butts,13035,33.2830945,-83.9543504
 "Calhoun, Georgia, US",US,Georgia,Calhoun,13037,31.53169785,-84.62725131
 "Camden, Georgia, US",US,Georgia,Camden,13039,30.92951916,-81.66601818
 "Candler, Georgia, US",US,Georgia,Candler,13043,32.40209349,-82.07702563
@@ -1079,14 +1113,14 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Clayton, Georgia, US",US,Georgia,Clayton,13063,33.54187245,-84.35594188
 "Clinch, Georgia, US",US,Georgia,Clinch,13065,30.91395822,-82.70432472
 "Cobb, Georgia, US",US,Georgia,Cobb,13067,33.94243204,-84.5761255
-"Coffee, Georgia, US",US,Georgia,Coffee,13069,31.54892966,-82.85492059999999
+"Coffee, Georgia, US",US,Georgia,Coffee,13069,31.54892966,-82.8549206
 "Colquitt, Georgia, US",US,Georgia,Colquitt,13071,31.18810588,-83.7677946
 "Columbia, Georgia, US",US,Georgia,Columbia,13073,33.54534185,-82.263524
 "Cook, Georgia, US",US,Georgia,Cook,13075,31.16068491,-83.42947229
 "Coweta, Georgia, US",US,Georgia,Coweta,13077,33.35334302,-84.76129976
 "Crawford, Georgia, US",US,Georgia,Crawford,13079,32.71391813,-83.98061238
 "Crisp, Georgia, US",US,Georgia,Crisp,13081,31.92289565,-83.76811843
-"Dade, Georgia, US",US,Georgia,Dade,13083,34.854916700000004,-85.50490424
+"Dade, Georgia, US",US,Georgia,Dade,13083,34.8549167,-85.50490424
 "Dawson, Georgia, US",US,Georgia,Dawson,13085,34.44244079,-84.16964071
 "DeKalb, Georgia, US",US,Georgia,DeKalb,13089,33.76944049,-84.22396017
 "Decatur, Georgia, US",US,Georgia,Decatur,13087,30.87967778,-84.57619536
@@ -1103,7 +1137,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Fannin, Georgia, US",US,Georgia,Fannin,13111,34.86430205,-84.316964
 "Fayette, Georgia, US",US,Georgia,Fayette,13113,33.41357794,-84.49089434
 "Floyd, Georgia, US",US,Georgia,Floyd,13115,34.26268279,-85.21577392
-"Forsyth, Georgia, US",US,Georgia,Forsyth,13117,34.22604035,-84.12315129999998
+"Forsyth, Georgia, US",US,Georgia,Forsyth,13117,34.22604035,-84.1231513
 "Franklin, Georgia, US",US,Georgia,Franklin,13119,34.37525597,-83.23159927
 "Fulton, Georgia, US",US,Georgia,Fulton,13121,33.79216944,-84.46319413
 "Gilmer, Georgia, US",US,Georgia,Gilmer,13123,34.69316688,-84.45802506
@@ -1120,20 +1154,20 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Harris, Georgia, US",US,Georgia,Harris,13145,32.73709786,-84.90538572
 "Hart, Georgia, US",US,Georgia,Hart,13147,34.34626973,-82.96567682
 "Heard, Georgia, US",US,Georgia,Heard,13149,33.29686567,-85.12886832
-"Henry, Georgia, US",US,Georgia,Henry,13151,33.4533428,-84.14814659999998
+"Henry, Georgia, US",US,Georgia,Henry,13151,33.4533428,-84.1481466
 "Houston, Georgia, US",US,Georgia,Houston,13153,32.45802497,-83.66879087
 "Irwin, Georgia, US",US,Georgia,Irwin,13155,31.60213036,-83.27501387
 "Jackson, Georgia, US",US,Georgia,Jackson,13157,34.13794553,-83.56814788
 "Jasper, Georgia, US",US,Georgia,Jasper,13159,33.31535543,-83.68844964
-"Jeff Davis, Georgia, US",US,Georgia,Jeff Davis,13161,31.80405727,-82.63724870000001
+"Jeff Davis, Georgia, US",US,Georgia,Jeff Davis,13161,31.80405727,-82.6372487
 "Jefferson, Georgia, US",US,Georgia,Jefferson,13163,33.05867328,-82.41609057
 "Jenkins, Georgia, US",US,Georgia,Jenkins,13165,32.79248718,-81.96040187
 "Johnson, Georgia, US",US,Georgia,Johnson,13167,32.70211082,-82.66166794
 "Jones, Georgia, US",US,Georgia,Jones,13169,33.02512137,-83.56019163
 "Lamar, Georgia, US",US,Georgia,Lamar,13171,33.07841647,-84.14263877
-"Lanier, Georgia, US",US,Georgia,Lanier,13173,31.038285700000007,-83.06472457
+"Lanier, Georgia, US",US,Georgia,Lanier,13173,31.0382857,-83.06472457
 "Laurens, Georgia, US",US,Georgia,Laurens,13175,32.46325233,-82.92221316
-"Lee, Georgia, US",US,Georgia,Lee,13177,31.779330600000005,-84.14324253
+"Lee, Georgia, US",US,Georgia,Lee,13177,31.7793306,-84.14324253
 "Liberty, Georgia, US",US,Georgia,Liberty,13179,31.82588896,-81.49251135
 "Lincoln, Georgia, US",US,Georgia,Lincoln,13181,33.79201475,-82.45024131
 "Long, Georgia, US",US,Georgia,Long,13183,31.75218791,-81.74952375
@@ -1152,9 +1186,9 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Morgan, Georgia, US",US,Georgia,Morgan,13211,33.59232073,-83.49129491
 "Murray, Georgia, US",US,Georgia,Murray,13213,34.78897608,-84.74993177
 "Muscogee, Georgia, US",US,Georgia,Muscogee,13215,32.50931999,-84.87142262
-"Newton, Georgia, US",US,Georgia,Newton,13217,33.55514538,-83.84547140000002
+"Newton, Georgia, US",US,Georgia,Newton,13217,33.55514538,-83.8454714
 "Oconee, Georgia, US",US,Georgia,Oconee,13219,33.83749973,-83.43679568
-"Oglethorpe, Georgia, US",US,Georgia,Oglethorpe,13221,33.878629600000004,-83.08278123
+"Oglethorpe, Georgia, US",US,Georgia,Oglethorpe,13221,33.8786296,-83.08278123
 "Out of GA, Georgia, US",US,Georgia,Out of GA,80013,,
 "Paulding, Georgia, US",US,Georgia,Paulding,13223,33.91969522,-84.86848792
 "Peach, Georgia, US",US,Georgia,Peach,13225,32.56934316,-83.82937
@@ -1162,7 +1196,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Pierce, Georgia, US",US,Georgia,Pierce,13229,31.35928155,-82.21598442
 "Pike, Georgia, US",US,Georgia,Pike,13231,33.09310242,-84.38790389
 "Polk, Georgia, US",US,Georgia,Polk,13233,34.00267074,-85.18677781
-"Pulaski, Georgia, US",US,Georgia,Pulaski,13235,32.23334561,-83.47549959999998
+"Pulaski, Georgia, US",US,Georgia,Pulaski,13235,32.23334561,-83.4754996
 "Putnam, Georgia, US",US,Georgia,Putnam,13237,33.32056115,-83.37552891
 "Quitman, Georgia, US",US,Georgia,Quitman,13239,31.86728114,-85.01773177
 "Rabun, Georgia, US",US,Georgia,Rabun,13241,34.88389445,-83.40304637
@@ -1185,7 +1219,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Thomas, Georgia, US",US,Georgia,Thomas,13275,30.86392347,-83.91847289
 "Tift, Georgia, US",US,Georgia,Tift,13277,31.45743864,-83.5236119
 "Toombs, Georgia, US",US,Georgia,Toombs,13279,32.12059861,-82.32957247
-"Towns, Georgia, US",US,Georgia,Towns,13281,34.91369188,-83.74107459999998
+"Towns, Georgia, US",US,Georgia,Towns,13281,34.91369188,-83.7410746
 "Treutlen, Georgia, US",US,Georgia,Treutlen,13283,32.40422134,-82.56904553
 "Troup, Georgia, US",US,Georgia,Troup,13285,33.03349196,-85.02812115
 "Turner, Georgia, US",US,Georgia,Turner,13287,31.71612656,-83.62069378
@@ -1210,17 +1244,17 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Grand Princess, US",US,Grand Princess,,99999,,
 "Guam, US",US,Guam,,66,13.4443,144.7937
 "Hawaii, Hawaii, US",US,Hawaii,Hawaii,15001,19.60121157,-155.5210167
-"Honolulu, Hawaii, US",US,Hawaii,Honolulu,15003,21.45803166,-157.97121819999995
+"Honolulu, Hawaii, US",US,Hawaii,Honolulu,15003,21.45803166,-157.9712182
 "Kauai, Hawaii, US",US,Hawaii,Kauai,15007,22.03935037,-159.5966786
-"Maui, Hawaii, US",US,Hawaii,Maui,15009,20.86399628,-156.56890969999995
+"Maui, Hawaii, US",US,Hawaii,Maui,15009,20.86399628,-156.5689097
 "Out of HI, Hawaii, US",US,Hawaii,Out of HI,80015,,
 "Unassigned, Hawaii, US",US,Hawaii,Unassigned,90015,,
-"Ada, Idaho, US",US,Idaho,Ada,16001,43.4526575,-116.24155159999998
+"Ada, Idaho, US",US,Idaho,Ada,16001,43.4526575,-116.2415516
 "Adams, Idaho, US",US,Idaho,Adams,16003,44.89333571,-116.4545247
 "Bannock, Idaho, US",US,Idaho,Bannock,16005,42.67002716,-112.2233311
-"Bear Lake, Idaho, US",US,Idaho,Bear Lake,16007,42.28269683,-111.32892379999998
+"Bear Lake, Idaho, US",US,Idaho,Bear Lake,16007,42.28269683,-111.3289238
 "Benewah, Idaho, US",US,Idaho,Benewah,16009,47.21754179,-116.6586851
-"Bingham, Idaho, US",US,Idaho,Bingham,16011,43.21672879999999,-112.3978437
+"Bingham, Idaho, US",US,Idaho,Bingham,16011,43.2167288,-112.3978437
 "Blaine, Idaho, US",US,Idaho,Blaine,16013,43.4085812,-113.9752658
 "Boise, Idaho, US",US,Idaho,Boise,16015,43.98829931,-115.7309284
 "Bonner, Idaho, US",US,Idaho,Bonner,16017,48.29996017,-116.6017932
@@ -1247,13 +1281,13 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Lemhi, Idaho, US",US,Idaho,Lemhi,16059,44.9438088,-113.9309747
 "Lewis, Idaho, US",US,Idaho,Lewis,16061,46.23315327,-116.434146
 "Lincoln, Idaho, US",US,Idaho,Lincoln,16063,43.0012336,-114.1358773
-"Madison, Idaho, US",US,Idaho,Madison,16065,43.78141028,-111.65384740000002
+"Madison, Idaho, US",US,Idaho,Madison,16065,43.78141028,-111.6538474
 "Minidoka, Idaho, US",US,Idaho,Minidoka,16067,42.85518524,-113.6357257
 "Nez Perce, Idaho, US",US,Idaho,Nez Perce,16069,46.32638236,-116.7500975
-"Oneida, Idaho, US",US,Idaho,Oneida,16071,42.19494279999999,-112.5407838
+"Oneida, Idaho, US",US,Idaho,Oneida,16071,42.1949428,-112.5407838
 "Owyhee, Idaho, US",US,Idaho,Owyhee,16073,42.58016894,-116.1693871
 "Payette, Idaho, US",US,Idaho,Payette,16075,44.00545243,-116.7647695
-"Power, Idaho, US",US,Idaho,Power,16077,42.69254894,-112.83957420000002
+"Power, Idaho, US",US,Idaho,Power,16077,42.69254894,-112.8395742
 "Shoshone, Idaho, US",US,Idaho,Shoshone,16079,47.35364087,-115.8916749
 "Teton, Idaho, US",US,Idaho,Teton,16081,43.75303583,-111.2056773
 "Twin Falls, Idaho, US",US,Idaho,Twin Falls,16083,42.35440512,-114.6685381
@@ -1307,8 +1341,8 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Kane, Illinois, US",US,Illinois,Kane,17089,41.93842729,-88.42861412
 "Kankakee, Illinois, US",US,Illinois,Kankakee,17091,41.13746989,-87.86205334
 "Kendall, Illinois, US",US,Illinois,Kendall,17093,41.59081014,-88.42869583
-"Knox, Illinois, US",US,Illinois,Knox,17095,40.93148779,-90.21330340000002
-"LaSalle, Illinois, US",US,Illinois,LaSalle,17099,41.34426129999999,-88.88633881
+"Knox, Illinois, US",US,Illinois,Knox,17095,40.93148779,-90.2133034
+"LaSalle, Illinois, US",US,Illinois,LaSalle,17099,41.3442613,-88.88633881
 "Lake, Illinois, US",US,Illinois,Lake,17097,42.3224907,-88.00367925
 "Lawrence, Illinois, US",US,Illinois,Lawrence,17101,38.71987914,-87.72884035
 "Lee, Illinois, US",US,Illinois,Lee,17103,41.74583951,-89.29977132
@@ -1371,7 +1405,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Blackford, Indiana, US",US,Indiana,Blackford,18009,40.47388153,-85.32499702
 "Boone, Indiana, US",US,Indiana,Boone,18011,40.0509304,-86.46841646
 "Brown, Indiana, US",US,Indiana,Brown,18013,39.19605589,-86.22868909
-"Carroll, Indiana, US",US,Indiana,Carroll,18015,40.580783200000006,-86.56198812
+"Carroll, Indiana, US",US,Indiana,Carroll,18015,40.5807832,-86.56198812
 "Cass, Indiana, US",US,Indiana,Cass,18017,40.76135835,-86.34830753
 "Clark, Indiana, US",US,Indiana,Clark,18019,38.48015445,-85.70510334
 "Clay, Indiana, US",US,Indiana,Clay,18021,39.39561833,-87.11723506
@@ -1382,7 +1416,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Dearborn, Indiana, US",US,Indiana,Dearborn,18029,39.14647946,-84.97333539
 "Decatur, Indiana, US",US,Indiana,Decatur,18031,39.30712658,-85.50087166
 "Delaware, Indiana, US",US,Indiana,Delaware,18035,40.22787247,-85.39732772
-"Dubois, Indiana, US",US,Indiana,Dubois,18037,38.36597551,-86.87924170000002
+"Dubois, Indiana, US",US,Indiana,Dubois,18037,38.36597551,-86.8792417
 "Elkhart, Indiana, US",US,Indiana,Elkhart,18039,41.59761169,-85.85875695
 "Fayette, Indiana, US",US,Indiana,Fayette,18041,39.63684962,-85.17797541
 "Floyd, Indiana, US",US,Indiana,Floyd,18043,38.32117957,-85.90385377
@@ -1399,7 +1433,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Henry, Indiana, US",US,Indiana,Henry,18065,39.93029017,-85.39625719
 "Howard, Indiana, US",US,Indiana,Howard,18067,40.48527731,-86.11351892
 "Huntington, Indiana, US",US,Indiana,Huntington,18069,40.82907273,-85.48822092
-"Jackson, Indiana, US",US,Indiana,Jackson,18071,38.90915820000001,-86.03851889
+"Jackson, Indiana, US",US,Indiana,Jackson,18071,38.9091582,-86.03851889
 "Jasper, Indiana, US",US,Indiana,Jasper,18073,41.02078733,-87.11553319
 "Jay, Indiana, US",US,Indiana,Jay,18075,40.43781032,-85.00576229
 "Jefferson, Indiana, US",US,Indiana,Jefferson,18077,38.78576239,-85.43633383
@@ -1422,7 +1456,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Newton, Indiana, US",US,Indiana,Newton,18111,40.95610449,-87.39635768
 "Noble, Indiana, US",US,Indiana,Noble,18113,41.39672484,-85.41966713
 "Ohio, Indiana, US",US,Indiana,Ohio,18115,38.955305,-84.96515993
-"Orange, Indiana, US",US,Indiana,Orange,18117,38.54118920000001,-86.49523093
+"Orange, Indiana, US",US,Indiana,Orange,18117,38.5411892,-86.49523093
 "Owen, Indiana, US",US,Indiana,Owen,18119,39.31145587,-86.83900724
 "Parke, Indiana, US",US,Indiana,Parke,18121,39.77202286,-87.20375833
 "Perry, Indiana, US",US,Indiana,Perry,18123,38.07809328,-86.63741946
@@ -1435,7 +1469,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Ripley, Indiana, US",US,Indiana,Ripley,18137,39.10235626,-85.26212744
 "Rush, Indiana, US",US,Indiana,Rush,18139,39.62002287,-85.4655599
 "Scott, Indiana, US",US,Indiana,Scott,18143,38.68672078,-85.74627859
-"Shelby, Indiana, US",US,Indiana,Shelby,18145,39.52305623,-85.79158570000001
+"Shelby, Indiana, US",US,Indiana,Shelby,18145,39.52305623,-85.7915857
 "Spencer, Indiana, US",US,Indiana,Spencer,18147,38.01519732,-87.0079644
 "St. Joseph, Indiana, US",US,Indiana,St. Joseph,18141,41.61756781,-86.29040834
 "Starke, Indiana, US",US,Indiana,Starke,18149,41.27890281,-86.64686895
@@ -1490,9 +1524,9 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Dubuque, Iowa, US",US,Iowa,Dubuque,19061,42.46815349,-90.88181925
 "Emmet, Iowa, US",US,Iowa,Emmet,19063,43.37782951,-94.67858943
 "Fayette, Iowa, US",US,Iowa,Fayette,19065,42.86271799,-91.8441231
-"Floyd, Iowa, US",US,Iowa,Floyd,19067,43.06000529999999,-92.78940097
+"Floyd, Iowa, US",US,Iowa,Floyd,19067,43.0600053,-92.78940097
 "Franklin, Iowa, US",US,Iowa,Franklin,19069,42.73270384,-93.26256925
-"Fremont, Iowa, US",US,Iowa,Fremont,19071,40.74542720000001,-95.60129045
+"Fremont, Iowa, US",US,Iowa,Fremont,19071,40.7454272,-95.60129045
 "Greene, Iowa, US",US,Iowa,Greene,19073,42.03614551,-94.39658081
 "Grundy, Iowa, US",US,Iowa,Grundy,19075,42.40183723,-92.78829551
 "Guthrie, Iowa, US",US,Iowa,Guthrie,19077,41.68378965,-94.50111014
@@ -1573,7 +1607,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Clay, Kansas, US",US,Kansas,Clay,20027,39.34948772,-97.16518128
 "Cloud, Kansas, US",US,Kansas,Cloud,20029,39.48028352,-97.64925343
 "Coffey, Kansas, US",US,Kansas,Coffey,20031,38.2365018,-95.73379515
-"Comanche, Kansas, US",US,Kansas,Comanche,20033,37.19114520000001,-99.27113247
+"Comanche, Kansas, US",US,Kansas,Comanche,20033,37.1911452,-99.27113247
 "Cowley, Kansas, US",US,Kansas,Cowley,20035,37.23781842,-96.83776647
 "Crawford, Kansas, US",US,Kansas,Crawford,20037,37.50675523,-94.85245778
 "Decatur, Kansas, US",US,Kansas,Decatur,20039,39.78468441,-100.4594081
@@ -1621,7 +1655,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Mitchell, Kansas, US",US,Kansas,Mitchell,20123,39.39331582,-98.20906732
 "Montgomery, Kansas, US",US,Kansas,Montgomery,20125,37.19236568,-95.74329258
 "Morris, Kansas, US",US,Kansas,Morris,20127,38.68827511,-96.65128437
-"Morton, Kansas, US",US,Kansas,Morton,20129,37.19141121,-101.79925190000002
+"Morton, Kansas, US",US,Kansas,Morton,20129,37.19141121,-101.7992519
 "Nemaha, Kansas, US",US,Kansas,Nemaha,20131,39.78345387,-96.01392079
 "Neosho, Kansas, US",US,Kansas,Neosho,20133,37.55862897,-95.30670046
 "Ness, Kansas, US",US,Kansas,Ness,20135,38.47974157,-99.91547333
@@ -1629,6 +1663,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Osage, Kansas, US",US,Kansas,Osage,20139,38.65235984,-95.72707998
 "Osborne, Kansas, US",US,Kansas,Osborne,20141,39.3503437,-98.76753828
 "Ottawa, Kansas, US",US,Kansas,Ottawa,20143,39.13237408,-97.65020313
+"Out of KS, Kansas, US",US,Kansas,Out of KS,80020,,
 "Pawnee, Kansas, US",US,Kansas,Pawnee,20145,38.18108732,-99.23692334
 "Phillips, Kansas, US",US,Kansas,Phillips,20147,39.78465501,-99.34668865
 "Pottawatomie, Kansas, US",US,Kansas,Pottawatomie,20149,39.37925655,-96.34564657
@@ -1682,7 +1717,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Caldwell, Kentucky, US",US,Kentucky,Caldwell,21033,37.14749129,-87.86948214
 "Calloway, Kentucky, US",US,Kentucky,Calloway,21035,36.62093411,-88.2731593
 "Campbell, Kentucky, US",US,Kentucky,Campbell,21037,38.94384345,-84.37875208
-"Carlisle, Kentucky, US",US,Kentucky,Carlisle,21039,36.85372876,-88.96692220000001
+"Carlisle, Kentucky, US",US,Kentucky,Carlisle,21039,36.85372876,-88.9669222
 "Carroll, Kentucky, US",US,Kentucky,Carroll,21041,38.66599534,-85.12601074
 "Carter, Kentucky, US",US,Kentucky,Carter,21043,38.31690743,-83.05092385
 "Casey, Kentucky, US",US,Kentucky,Casey,21045,37.32533118,-84.92726209
@@ -1690,9 +1725,9 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Clark, Kentucky, US",US,Kentucky,Clark,21049,37.9689263,-84.14615986
 "Clay, Kentucky, US",US,Kentucky,Clay,21051,37.16451126,-83.712575
 "Clinton, Kentucky, US",US,Kentucky,Clinton,21053,36.72581156,-85.13377529
-"Crittenden, Kentucky, US",US,Kentucky,Crittenden,21055,37.35839237,-88.08826090000002
+"Crittenden, Kentucky, US",US,Kentucky,Crittenden,21055,37.35839237,-88.0882609
 "Cumberland, Kentucky, US",US,Kentucky,Cumberland,21057,36.78926125,-85.39050034
-"Daviess, Kentucky, US",US,Kentucky,Daviess,21059,37.73028906,-87.09019479999998
+"Daviess, Kentucky, US",US,Kentucky,Daviess,21059,37.73028906,-87.0901948
 "Edmonson, Kentucky, US",US,Kentucky,Edmonson,21061,37.21218923,-86.23955613
 "Elliott, Kentucky, US",US,Kentucky,Elliott,21063,38.11624059,-83.09771563
 "Estill, Kentucky, US",US,Kentucky,Estill,21065,37.69241417,-83.95956369
@@ -1715,7 +1750,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Hart, Kentucky, US",US,Kentucky,Hart,21099,37.29943898,-85.88461055
 "Henderson, Kentucky, US",US,Kentucky,Henderson,21101,37.79344553,-87.57392021
 "Henry, Kentucky, US",US,Kentucky,Henry,21103,38.44942688,-85.11587507
-"Hickman, Kentucky, US",US,Kentucky,Hickman,21105,36.67948079999999,-88.97875928
+"Hickman, Kentucky, US",US,Kentucky,Hickman,21105,36.6794808,-88.97875928
 "Hopkins, Kentucky, US",US,Kentucky,Hopkins,21107,37.30939025,-87.54670406
 "Jackson, Kentucky, US",US,Kentucky,Jackson,21109,37.41866422,-83.99825483
 "Jefferson, Kentucky, US",US,Kentucky,Jefferson,21111,38.18664655,-85.65931031
@@ -1738,7 +1773,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Madison, Kentucky, US",US,Kentucky,Madison,21151,37.71659336,-84.27220275
 "Magoffin, Kentucky, US",US,Kentucky,Magoffin,21153,37.70820545,-83.0657714
 "Marion, Kentucky, US",US,Kentucky,Marion,21155,37.55218078,-85.26898542
-"Marshall, Kentucky, US",US,Kentucky,Marshall,21157,36.88007070000001,-88.32803576
+"Marshall, Kentucky, US",US,Kentucky,Marshall,21157,36.8800707,-88.32803576
 "Martin, Kentucky, US",US,Kentucky,Martin,21159,37.79990579,-82.51247478
 "Mason, Kentucky, US",US,Kentucky,Mason,21161,38.59471935,-83.82151043
 "McCracken, Kentucky, US",US,Kentucky,McCracken,21145,37.05350953,-88.70445755
@@ -1786,7 +1821,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Woodford, Kentucky, US",US,Kentucky,Woodford,21239,38.04178222,-84.7417556
 "Acadia, Louisiana, US",US,Louisiana,Acadia,22001,30.2950649,-92.41419698
 "Allen, Louisiana, US",US,Louisiana,Allen,22003,30.65385745,-92.82442028
-"Ascension, Louisiana, US",US,Louisiana,Ascension,22005,30.20406249,-90.91328409999998
+"Ascension, Louisiana, US",US,Louisiana,Ascension,22005,30.20406249,-90.9132841
 "Assumption, Louisiana, US",US,Louisiana,Assumption,22007,29.89946234,-91.06461642
 "Avoyelles, Louisiana, US",US,Louisiana,Avoyelles,22009,31.07796211,-92.00079449
 "Beauregard, Louisiana, US",US,Louisiana,Beauregard,22011,30.64836518,-93.34173616
@@ -1880,14 +1915,14 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Dorchester, Maryland, US",US,Maryland,Dorchester,24019,38.45413522,-76.02752426
 "Frederick, Maryland, US",US,Maryland,Frederick,24021,39.47296601,-77.39999394
 "Garrett, Maryland, US",US,Maryland,Garrett,24023,39.52786077,-79.27355126
-"Harford, Maryland, US",US,Maryland,Harford,24025,39.55010644,-76.30775940000002
+"Harford, Maryland, US",US,Maryland,Harford,24025,39.55010644,-76.3077594
 "Howard, Maryland, US",US,Maryland,Howard,24027,39.25305293,-76.93126208
 "Kent, Maryland, US",US,Maryland,Kent,24029,39.24976208,-76.04741541
 "Montgomery, Maryland, US",US,Maryland,Montgomery,24031,39.13676329,-77.20358245
 "Prince George's, Maryland, US",US,Maryland,Prince George's,24033,38.83070039,-76.8496441
 "Queen Anne's, Maryland, US",US,Maryland,Queen Anne's,24035,39.06198912,-76.03530977
 "Somerset, Maryland, US",US,Maryland,Somerset,24039,38.1163542,-75.75118623
-"St. Mary's, Maryland, US",US,Maryland,St. Mary's,24037,38.30058422,-76.60629279999998
+"St. Mary's, Maryland, US",US,Maryland,St. Mary's,24037,38.30058422,-76.6062928
 "Talbot, Maryland, US",US,Maryland,Talbot,24041,38.76618159,-76.10882561
 "Unassigned, Maryland, US",US,Maryland,Unassigned,90024,,
 "Washington, Maryland, US",US,Maryland,Washington,24043,39.60835778,-77.82002295
@@ -1917,17 +1952,17 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Barry, Michigan, US",US,Michigan,Barry,26015,42.59513984,-85.30834519
 "Bay, Michigan, US",US,Michigan,Bay,26017,43.70639106,-83.98731479
 "Benzie, Michigan, US",US,Michigan,Benzie,26019,44.63899297,-86.01608482
-"Berrien, Michigan, US",US,Michigan,Berrien,26021,41.95447397,-86.41313079999998
+"Berrien, Michigan, US",US,Michigan,Berrien,26021,41.95447397,-86.4131308
 "Branch, Michigan, US",US,Michigan,Branch,26023,41.91600556,-85.05929476
 "Calhoun, Michigan, US",US,Michigan,Calhoun,26025,42.24633834,-85.00493569
 "Cass, Michigan, US",US,Michigan,Cass,26027,41.91522292,-85.99405727
 "Charlevoix, Michigan, US",US,Michigan,Charlevoix,26029,45.37790017,-85.19614053
 "Cheboygan, Michigan, US",US,Michigan,Cheboygan,26031,45.44787015,-84.50122149
 "Chippewa, Michigan, US",US,Michigan,Chippewa,26033,46.29552653,-84.54353449
-"Clare, Michigan, US",US,Michigan,Clare,26035,43.98794227,-84.84819859999998
+"Clare, Michigan, US",US,Michigan,Clare,26035,43.98794227,-84.8481986
 "Clinton, Michigan, US",US,Michigan,Clinton,26037,42.94400871,-84.60145248
 "Crawford, Michigan, US",US,Michigan,Crawford,26039,44.68255561,-84.61006219
-"Delta, Michigan, US",US,Michigan,Delta,26041,45.90484910000001,-86.9080745
+"Delta, Michigan, US",US,Michigan,Delta,26041,45.9048491,-86.9080745
 "Dickinson, Michigan, US",US,Michigan,Dickinson,26043,46.00999672,-87.86961634
 "Eaton, Michigan, US",US,Michigan,Eaton,26045,42.59599185,-84.83740035
 "Emmet, Michigan, US",US,Michigan,Emmet,26047,45.52625509,-84.89083249
@@ -1974,7 +2009,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Oakland, Michigan, US",US,Michigan,Oakland,26125,42.66090111,-83.38595416
 "Oceana, Michigan, US",US,Michigan,Oceana,26127,43.64124435,-86.26726673
 "Ogemaw, Michigan, US",US,Michigan,Ogemaw,26129,44.33481032,-84.12725175
-"Ontonagon, Michigan, US",US,Michigan,Ontonagon,26131,46.665226200000006,-89.31390481
+"Ontonagon, Michigan, US",US,Michigan,Ontonagon,26131,46.6652262,-89.31390481
 "Osceola, Michigan, US",US,Michigan,Osceola,26133,43.98992088,-85.32566756
 "Oscoda, Michigan, US",US,Michigan,Oscoda,26135,44.68192279,-84.12939244
 "Otsego, Michigan, US",US,Michigan,Otsego,26137,45.02085831,-84.59898295
@@ -1982,10 +2017,10 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Out of MI, Michigan, US",US,Michigan,Out of MI,80026,,
 "Presque Isle, Michigan, US",US,Michigan,Presque Isle,26141,45.34018577,-83.91498656
 "Roscommon, Michigan, US",US,Michigan,Roscommon,26143,44.33473082,-84.61067651
-"Saginaw, Michigan, US",US,Michigan,Saginaw,26145,43.33433923,-84.05131209999998
+"Saginaw, Michigan, US",US,Michigan,Saginaw,26145,43.33433923,-84.0513121
 "Sanilac, Michigan, US",US,Michigan,Sanilac,26151,43.42406072,-82.82055898
 "Schoolcraft, Michigan, US",US,Michigan,Schoolcraft,26153,46.19235734,-86.19972234
-"Shiawassee, Michigan, US",US,Michigan,Shiawassee,26155,42.95392800000001,-84.14585902
+"Shiawassee, Michigan, US",US,Michigan,Shiawassee,26155,42.953928,-84.14585902
 "St. Clair, Michigan, US",US,Michigan,St. Clair,26147,42.92655373,-82.67937954
 "St. Joseph, Michigan, US",US,Michigan,St. Joseph,26149,41.91441767,-85.52797979
 "Tuscola, Michigan, US",US,Michigan,Tuscola,26157,43.46606813,-83.41897025
@@ -2093,7 +2128,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Chickasaw, Mississippi, US",US,Mississippi,Chickasaw,28017,33.91983202,-88.9481545
 "Choctaw, Mississippi, US",US,Mississippi,Choctaw,28019,33.34598242,-89.24809382
 "Claiborne, Mississippi, US",US,Mississippi,Claiborne,28021,31.97061673,-90.90702196
-"Clarke, Mississippi, US",US,Mississippi,Clarke,28023,32.04158545,-88.68896219999998
+"Clarke, Mississippi, US",US,Mississippi,Clarke,28023,32.04158545,-88.6889622
 "Clay, Mississippi, US",US,Mississippi,Clay,28025,33.65358105,-88.77784255
 "Coahoma, Mississippi, US",US,Mississippi,Coahoma,28027,34.22772299,-90.60415045
 "Copiah, Mississippi, US",US,Mississippi,Copiah,28029,31.86977774,-90.44565118
@@ -2114,18 +2149,18 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Jackson, Mississippi, US",US,Mississippi,Jackson,28059,30.54020656,-88.64184064
 "Jasper, Mississippi, US",US,Mississippi,Jasper,28061,32.01922104,-89.11786866
 "Jefferson, Mississippi, US",US,Mississippi,Jefferson,28063,31.73397872,-91.03764977
-"Jefferson Davis, Mississippi, US",US,Mississippi,Jefferson Davis,28065,31.56884708,-89.82670990000003
-"Jones, Mississippi, US",US,Mississippi,Jones,28067,31.62257767,-89.16896899999998
+"Jefferson Davis, Mississippi, US",US,Mississippi,Jefferson Davis,28065,31.56884708,-89.8267099
+"Jones, Mississippi, US",US,Mississippi,Jones,28067,31.62257767,-89.168969
 "Kemper, Mississippi, US",US,Mississippi,Kemper,28069,32.75462946,-88.64105766
 "Lafayette, Mississippi, US",US,Mississippi,Lafayette,28071,34.35687874,-89.48490961
 "Lamar, Mississippi, US",US,Mississippi,Lamar,28073,31.20572971,-89.5077704
 "Lauderdale, Mississippi, US",US,Mississippi,Lauderdale,28075,32.40419769,-88.66229662
 "Lawrence, Mississippi, US",US,Mississippi,Lawrence,28077,31.55147224,-90.10841127
 "Leake, Mississippi, US",US,Mississippi,Leake,28079,32.7536828,-89.52402044
-"Lee, Mississippi, US",US,Mississippi,Lee,28081,34.291877500000005,-88.68149954
+"Lee, Mississippi, US",US,Mississippi,Lee,28081,34.2918775,-88.68149954
 "Leflore, Mississippi, US",US,Mississippi,Leflore,28083,33.55545125,-90.29900733
 "Lincoln, Mississippi, US",US,Mississippi,Lincoln,28085,31.53288662,-90.45391915
-"Lowndes, Mississippi, US",US,Mississippi,Lowndes,28087,33.47386518,-88.44191529999998
+"Lowndes, Mississippi, US",US,Mississippi,Lowndes,28087,33.47386518,-88.4419153
 "Madison, Mississippi, US",US,Mississippi,Madison,28089,32.63389156,-90.03513564
 "Marion, Mississippi, US",US,Mississippi,Marion,28091,31.23132643,-89.8209217
 "Marshall, Mississippi, US",US,Mississippi,Marshall,28093,34.76216286,-89.50299462
@@ -2139,11 +2174,11 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Pearl River, Mississippi, US",US,Mississippi,Pearl River,28109,30.77090935,-89.58677275
 "Perry, Mississippi, US",US,Mississippi,Perry,28111,31.17161885,-88.99281835
 "Pike, Mississippi, US",US,Mississippi,Pike,28113,31.17507789,-90.40392572
-"Pontotoc, Mississippi, US",US,Mississippi,Pontotoc,28115,34.226046000000004,-89.03636807
+"Pontotoc, Mississippi, US",US,Mississippi,Pontotoc,28115,34.226046,-89.03636807
 "Prentiss, Mississippi, US",US,Mississippi,Prentiss,28117,34.61810501,-88.51986294
 "Quitman, Mississippi, US",US,Mississippi,Quitman,28119,34.25157572,-90.28908
 "Rankin, Mississippi, US",US,Mississippi,Rankin,28121,32.26469147,-89.94537876
-"Scott, Mississippi, US",US,Mississippi,Scott,28123,32.406704100000006,-89.53789439
+"Scott, Mississippi, US",US,Mississippi,Scott,28123,32.4067041,-89.53789439
 "Sharkey, Mississippi, US",US,Mississippi,Sharkey,28125,32.88149103,-90.8159538
 "Simpson, Mississippi, US",US,Mississippi,Simpson,28127,31.91282117,-89.91716179
 "Smith, Mississippi, US",US,Mississippi,Smith,28129,32.01744532,-89.50644846
@@ -2163,7 +2198,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Webster, Mississippi, US",US,Mississippi,Webster,28155,33.61300486,-89.28392912
 "Wilkinson, Mississippi, US",US,Mississippi,Wilkinson,28157,31.16078225,-91.31018819
 "Winston, Mississippi, US",US,Mississippi,Winston,28159,33.08747908,-89.03391385
-"Yalobusha, Mississippi, US",US,Mississippi,Yalobusha,28161,34.02824175,-89.70762049999998
+"Yalobusha, Mississippi, US",US,Mississippi,Yalobusha,28161,34.02824175,-89.7076205
 "Yazoo, Mississippi, US",US,Mississippi,Yazoo,28163,32.77890365,-90.39656148
 "Adair, Missouri, US",US,Missouri,Adair,29001,40.19058551,-92.60078167
 "Andrew, Missouri, US",US,Missouri,Andrew,29003,39.98492163,-94.80163024
@@ -2266,7 +2301,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "St. Charles, Missouri, US",US,Missouri,St. Charles,29183,38.77875681,-90.66662425
 "St. Clair, Missouri, US",US,Missouri,St. Clair,29185,38.03699437,-93.77631447
 "St. Francois, Missouri, US",US,Missouri,St. Francois,29187,37.81214171,-90.47598685
-"St. Louis, Missouri, US",US,Missouri,St. Louis,29189,38.63770039999999,-90.4458375
+"St. Louis, Missouri, US",US,Missouri,St. Louis,29189,38.6377004,-90.4458375
 "St. Louis City, Missouri, US",US,Missouri,St. Louis City,29510,38.63555736,-90.24349225
 "Ste. Genevieve, Missouri, US",US,Missouri,Ste. Genevieve,29186,37.89090059,-90.1949941
 "Stoddard, Missouri, US",US,Missouri,Stoddard,29207,36.85571651,-89.9444155
@@ -2290,9 +2325,9 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Carter, Montana, US",US,Montana,Carter,30011,45.5197966,-104.5395536
 "Cascade, Montana, US",US,Montana,Cascade,30013,47.30797024,-111.3467922
 "Chouteau, Montana, US",US,Montana,Chouteau,30015,47.88084126,-110.4353362
-"Custer, Montana, US",US,Montana,Custer,30017,46.25319932,-105.57375259999998
-"Daniels, Montana, US",US,Montana,Daniels,30019,48.78420029,-105.54763429999998
-"Dawson, Montana, US",US,Montana,Dawson,30021,47.26584855,-104.89444170000002
+"Custer, Montana, US",US,Montana,Custer,30017,46.25319932,-105.5737526
+"Daniels, Montana, US",US,Montana,Daniels,30019,48.78420029,-105.5476343
+"Dawson, Montana, US",US,Montana,Dawson,30021,47.26584855,-104.8944417
 "Deer Lodge, Montana, US",US,Montana,Deer Lodge,30023,46.05953325,-113.073353
 "Fallon, Montana, US",US,Montana,Fallon,30025,46.33478338,-104.4183565
 "Fergus, Montana, US",US,Montana,Fergus,30027,47.26331584,-109.2245206
@@ -2301,7 +2336,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Garfield, Montana, US",US,Montana,Garfield,30033,47.27545948,-107.0002351
 "Glacier, Montana, US",US,Montana,Glacier,30035,48.70513576,-112.9934235
 "Golden Valley, Montana, US",US,Montana,Golden Valley,30037,46.3816474,-109.1768522
-"Granite, Montana, US",US,Montana,Granite,30039,46.40605220000001,-113.4414186
+"Granite, Montana, US",US,Montana,Granite,30039,46.4060522,-113.4414186
 "Hill, Montana, US",US,Montana,Hill,30041,48.62879827,-110.1129252
 "Jefferson, Montana, US",US,Montana,Jefferson,30043,46.14907081,-112.094396
 "Judith Basin, Montana, US",US,Montana,Judith Basin,30045,47.04581276,-110.2660688
@@ -2313,19 +2348,19 @@ Turkey,Turkey,,,,38.9637,35.2433
 "McCone, Montana, US",US,Montana,McCone,30055,47.64469406,-105.7944994
 "Meagher, Montana, US",US,Montana,Meagher,30059,46.59907074,-110.8898557
 "Mineral, Montana, US",US,Montana,Mineral,30061,47.15283992,-115.0015239
-"Missoula, Montana, US",US,Montana,Missoula,30063,47.03728583,-113.92135079999998
+"Missoula, Montana, US",US,Montana,Missoula,30063,47.03728583,-113.9213508
 "Musselshell, Montana, US",US,Montana,Musselshell,30065,46.49684637,-108.39498
-"Park, Montana, US",US,Montana,Park,30067,45.48965095,-110.52643940000002
+"Park, Montana, US",US,Montana,Park,30067,45.48965095,-110.5264394
 "Petroleum, Montana, US",US,Montana,Petroleum,30069,47.1182463,-108.2508876
 "Phillips, Montana, US",US,Montana,Phillips,30071,48.25936577,-107.9128511
 "Pondera, Montana, US",US,Montana,Pondera,30073,48.22773388,-112.2252703
 "Powder River, Montana, US",US,Montana,Powder River,30075,45.39617714,-105.636738
 "Powell, Montana, US",US,Montana,Powell,30077,46.85538891,-112.9359164
 "Prairie, Montana, US",US,Montana,Prairie,30079,46.86048047,-105.379384
-"Ravalli, Montana, US",US,Montana,Ravalli,30081,46.08520862,-114.11891640000002
+"Ravalli, Montana, US",US,Montana,Ravalli,30081,46.08520862,-114.1189164
 "Richland, Montana, US",US,Montana,Richland,30083,47.78668011,-104.5610786
 "Roosevelt, Montana, US",US,Montana,Roosevelt,30085,48.29607488,-105.0079268
-"Rosebud, Montana, US",US,Montana,Rosebud,30087,46.23397237,-106.72928799999998
+"Rosebud, Montana, US",US,Montana,Rosebud,30087,46.23397237,-106.729288
 "Sanders, Montana, US",US,Montana,Sanders,30089,47.67657534,-115.1329916
 "Sheridan, Montana, US",US,Montana,Sheridan,30091,48.72085833,-104.503829
 "Silver Bow, Montana, US",US,Montana,Silver Bow,30093,45.90018933,-112.6620092
@@ -2333,13 +2368,13 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Sweet Grass, Montana, US",US,Montana,Sweet Grass,30097,45.81367654,-109.9425686
 "Teton, Montana, US",US,Montana,Teton,30099,47.83741052,-112.2410688
 "Toole, Montana, US",US,Montana,Toole,30101,48.65577551,-111.6942414
-"Treasure, Montana, US",US,Montana,Treasure,30103,46.20973220000001,-107.2666516
+"Treasure, Montana, US",US,Montana,Treasure,30103,46.2097322,-107.2666516
 "Unassigned, Montana, US",US,Montana,Unassigned,90030,,
 "Valley, Montana, US",US,Montana,Valley,30105,48.36435097,-106.6669635
 "Wheatland, Montana, US",US,Montana,Wheatland,30107,46.46652491,-109.8464636
 "Wibaux, Montana, US",US,Montana,Wibaux,30109,46.95925154,-104.2510927
 "Yellowstone, Montana, US",US,Montana,Yellowstone,30111,45.93955949,-108.2691486
-"Adams, Nebraska, US",US,Nebraska,Adams,31001,40.52449420000001,-98.50117804
+"Adams, Nebraska, US",US,Nebraska,Adams,31001,40.5244942,-98.50117804
 "Antelope, Nebraska, US",US,Nebraska,Antelope,31003,42.17695516,-98.0666283
 "Arthur, Nebraska, US",US,Nebraska,Arthur,31005,41.56896142,-101.6959559
 "Banner, Nebraska, US",US,Nebraska,Banner,31007,41.54634427,-103.7114332
@@ -2411,7 +2446,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Pierce, Nebraska, US",US,Nebraska,Pierce,31139,42.26434853,-97.60122773
 "Platte, Nebraska, US",US,Nebraska,Platte,31141,41.57246836,-97.52144359
 "Polk, Nebraska, US",US,Nebraska,Polk,31143,41.18813488,-97.56630712
-"Red Willow, Nebraska, US",US,Nebraska,Red Willow,31145,40.17556879999999,-100.476998
+"Red Willow, Nebraska, US",US,Nebraska,Red Willow,31145,40.1755688,-100.476998
 "Richardson, Nebraska, US",US,Nebraska,Richardson,31147,40.1247415,-95.71755036
 "Rock, Nebraska, US",US,Nebraska,Rock,31149,42.42252217,-99.44832069
 "Saline, Nebraska, US",US,Nebraska,Saline,31151,40.52418865,-97.14085859
@@ -2446,7 +2481,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Lyon, Nevada, US",US,Nevada,Lyon,32019,39.01777974,-119.1870479
 "Mineral, Nevada, US",US,Nevada,Mineral,32021,38.53841696,-118.4344506
 "Nye, Nevada, US",US,Nevada,Nye,32023,38.04264256,-116.4722702
-"Pershing, Nevada, US",US,Nevada,Pershing,32027,40.44003782,-118.40056409999998
+"Pershing, Nevada, US",US,Nevada,Pershing,32027,40.44003782,-118.4005641
 "Storey, Nevada, US",US,Nevada,Storey,32029,39.44875482,-119.5250207
 "Unassigned, Nevada, US",US,Nevada,Unassigned,90032,,
 "Washoe, Nevada, US",US,Nevada,Washoe,32031,40.66562265,-119.6631594
@@ -2475,10 +2510,10 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Mercer, New Jersey, US",US,New Jersey,Mercer,34021,40.28047017,-74.70479631
 "Middlesex, New Jersey, US",US,New Jersey,Middlesex,34023,40.43629879,-74.41426991
 "Monmouth, New Jersey, US",US,New Jersey,Monmouth,34025,40.26549699,-74.22240686
-"Morris, New Jersey, US",US,New Jersey,Morris,34027,40.86095313,-74.54553709999998
+"Morris, New Jersey, US",US,New Jersey,Morris,34027,40.86095313,-74.5455371
 "Ocean, New Jersey, US",US,New Jersey,Ocean,34029,39.8895449,-74.28089251
 "Passaic, New Jersey, US",US,New Jersey,Passaic,34031,41.03238628,-74.29954144
-"Salem, New Jersey, US",US,New Jersey,Salem,34033,39.58719656,-75.34696629999998
+"Salem, New Jersey, US",US,New Jersey,Salem,34033,39.58719656,-75.3469663
 "Somerset, New Jersey, US",US,New Jersey,Somerset,34035,40.56465737,-74.61683016
 "Sussex, New Jersey, US",US,New Jersey,Sussex,34037,41.13891592,-74.69118243
 "Unassigned, New Jersey, US",US,New Jersey,Unassigned,90034,,
@@ -2488,7 +2523,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Catron, New Mexico, US",US,New Mexico,Catron,35003,33.91514144,-108.4046587
 "Chaves, New Mexico, US",US,New Mexico,Chaves,35005,33.36406072,-104.4665365
 "Cibola, New Mexico, US",US,New Mexico,Cibola,35006,34.91131525,-107.998876
-"Colfax, New Mexico, US",US,New Mexico,Colfax,35007,36.60569702,-104.64726740000002
+"Colfax, New Mexico, US",US,New Mexico,Colfax,35007,36.60569702,-104.6472674
 "Curry, New Mexico, US",US,New Mexico,Curry,35009,34.57421077,-103.3468876
 "De Baca, New Mexico, US",US,New Mexico,De Baca,35011,34.34274529,-104.4117842
 "Dona Ana, New Mexico, US",US,New Mexico,Dona Ana,35013,32.35275771,-106.8329387
@@ -2500,8 +2535,8 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Lea, New Mexico, US",US,New Mexico,Lea,35025,32.79215361,-103.4123733
 "Lincoln, New Mexico, US",US,New Mexico,Lincoln,35027,33.74526079,-105.4586166
 "Los Alamos, New Mexico, US",US,New Mexico,Los Alamos,35028,35.86631386,-106.3134985
-"Luna, New Mexico, US",US,New Mexico,Luna,35029,32.18179341,-107.75088259999998
-"McKinley, New Mexico, US",US,New Mexico,McKinley,35031,35.58007720000001,-108.262245
+"Luna, New Mexico, US",US,New Mexico,Luna,35029,32.18179341,-107.7508826
+"McKinley, New Mexico, US",US,New Mexico,McKinley,35031,35.5800772,-108.262245
 "Mora, New Mexico, US",US,New Mexico,Mora,35033,36.01095101,-104.9497716
 "Otero, New Mexico, US",US,New Mexico,Otero,35035,32.61348406,-105.7417604
 "Quay, New Mexico, US",US,New Mexico,Quay,35037,35.10403332,-103.5481727
@@ -2524,14 +2559,14 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Broome, New York, US",US,New York,Broome,36007,42.15903158,-75.81326086
 "Cattaraugus, New York, US",US,New York,Cattaraugus,36009,42.24778241,-78.67923096
 "Cayuga, New York, US",US,New York,Cayuga,36011,42.91261714,-76.55731592
-"Chautauqua, New York, US",US,New York,Chautauqua,36013,42.22769210000001,-79.36691763
+"Chautauqua, New York, US",US,New York,Chautauqua,36013,42.2276921,-79.36691763
 "Chemung, New York, US",US,New York,Chemung,36015,42.13891056,-76.7638805
 "Chenango, New York, US",US,New York,Chenango,36017,42.49430041,-75.60887553
 "Clinton, New York, US",US,New York,Clinton,36019,44.74530905,-73.67875352
 "Columbia, New York, US",US,New York,Columbia,36021,42.24819348,-73.63089095
 "Cortland, New York, US",US,New York,Cortland,36023,42.59509207,-76.07048931
 "Delaware, New York, US",US,New York,Delaware,36025,42.19837623,-74.96709306
-"Dutchess, New York, US",US,New York,Dutchess,36027,41.76486060000001,-73.74356679
+"Dutchess, New York, US",US,New York,Dutchess,36027,41.7648606,-73.74356679
 "Erie, New York, US",US,New York,Erie,36029,42.76249024,-78.73063652
 "Essex, New York, US",US,New York,Essex,36031,44.11630765,-73.77297842
 "Franklin, New York, US",US,New York,Franklin,36033,44.59040891,-74.29926032
@@ -2548,7 +2583,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Monroe, New York, US",US,New York,Monroe,36055,43.14638895,-77.69322942
 "Montgomery, New York, US",US,New York,Montgomery,36057,42.90123494,-74.44011632
 "Nassau, New York, US",US,New York,Nassau,36059,40.74066522,-73.58941873
-"New York, New York, US",US,New York,New York,36061,40.76727260000001,-73.97152637
+"New York, New York, US",US,New York,New York,36061,40.7672726,-73.97152637
 "Niagara, New York, US",US,New York,Niagara,36063,43.19898042,-78.74777412
 "Oneida, New York, US",US,New York,Oneida,36065,43.24375382,-75.43710392
 "Onondaga, New York, US",US,New York,Onondaga,36067,43.00491923,-76.19971155
@@ -2565,7 +2600,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Rockland, New York, US",US,New York,Rockland,36087,41.15027894,-74.02560498
 "Saratoga, New York, US",US,New York,Saratoga,36091,43.10904162,-73.86653895
 "Schenectady, New York, US",US,New York,Schenectady,36093,42.81668777,-74.05278291
-"Schoharie, New York, US",US,New York,Schoharie,36095,42.58831742,-74.44339029999998
+"Schoharie, New York, US",US,New York,Schoharie,36095,42.58831742,-74.4433903
 "Schuyler, New York, US",US,New York,Schuyler,36097,42.39184015,-76.8773299
 "Seneca, New York, US",US,New York,Seneca,36099,42.78081007,-76.82497064
 "St. Lawrence, New York, US",US,New York,St. Lawrence,36089,44.4976179,-75.06550039
@@ -2583,7 +2618,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Wyoming, New York, US",US,New York,Wyoming,36121,42.70145109,-78.22199579
 "Yates, New York, US",US,New York,Yates,36123,42.63505484,-77.10369919
 "Alamance, North Carolina, US",US,North Carolina,Alamance,37001,36.0434701,-79.39976137
-"Alexander, North Carolina, US",US,North Carolina,Alexander,37003,35.922379600000006,-81.17751948
+"Alexander, North Carolina, US",US,North Carolina,Alexander,37003,35.9223796,-81.17751948
 "Alleghany, North Carolina, US",US,North Carolina,Alleghany,37005,36.49360862,-81.12857041
 "Anson, North Carolina, US",US,North Carolina,Anson,37007,34.97403241,-80.09953279
 "Ashe, North Carolina, US",US,North Carolina,Ashe,37009,36.43296207,-81.49862729
@@ -2635,7 +2670,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Johnston, North Carolina, US",US,North Carolina,Johnston,37101,35.51745004,-78.36622717
 "Jones, North Carolina, US",US,North Carolina,Jones,37103,35.02254606,-77.35870791
 "Lee, North Carolina, US",US,North Carolina,Lee,37105,35.47623147,-79.17569362
-"Lenoir, North Carolina, US",US,North Carolina,Lenoir,37107,35.24032589999999,-77.64245615
+"Lenoir, North Carolina, US",US,North Carolina,Lenoir,37107,35.2403259,-77.64245615
 "Lincoln, North Carolina, US",US,North Carolina,Lincoln,37109,35.48508185,-81.21740317
 "Macon, North Carolina, US",US,North Carolina,Macon,37113,35.14867843,-83.41696617
 "Madison, North Carolina, US",US,North Carolina,Madison,37115,35.85402722,-82.71346418
@@ -2659,7 +2694,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Polk, North Carolina, US",US,North Carolina,Polk,37149,35.27820615,-82.16812354
 "Randolph, North Carolina, US",US,North Carolina,Randolph,37151,35.71015088,-79.80570339
 "Richmond, North Carolina, US",US,North Carolina,Richmond,37153,35.00417719,-79.74491009
-"Robeson, North Carolina, US",US,North Carolina,Robeson,37155,34.64244496,-79.10250529999998
+"Robeson, North Carolina, US",US,North Carolina,Robeson,37155,34.64244496,-79.1025053
 "Rockingham, North Carolina, US",US,North Carolina,Rockingham,37157,36.39593137,-79.77504841
 "Rowan, North Carolina, US",US,North Carolina,Rowan,37159,35.64003916,-80.52446628
 "Rutherford, North Carolina, US",US,North Carolina,Rutherford,37161,35.40114178,-81.92112099
@@ -2694,7 +2729,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Cass, North Dakota, US",US,North Dakota,Cass,38017,46.93201724,-97.2444719
 "Cavalier, North Dakota, US",US,North Dakota,Cavalier,38019,48.77286211,-98.46685243
 "Dickey, North Dakota, US",US,North Dakota,Dickey,38021,46.11017712,-98.5049008
-"Divide, North Dakota, US",US,North Dakota,Divide,38023,48.814938700000006,-103.4873611
+"Divide, North Dakota, US",US,North Dakota,Divide,38023,48.8149387,-103.4873611
 "Dunn, North Dakota, US",US,North Dakota,Dunn,38025,47.35423935,-102.6160468
 "Eddy, North Dakota, US",US,North Dakota,Eddy,38027,47.71701474,-98.90432337
 "Emmons, North Dakota, US",US,North Dakota,Emmons,38029,46.28398398,-100.2389766
@@ -2709,7 +2744,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Logan, North Dakota, US",US,North Dakota,Logan,38047,46.45729487,-99.47719806
 "McHenry, North Dakota, US",US,North Dakota,McHenry,38049,48.23104458,-100.6324822
 "McIntosh, North Dakota, US",US,North Dakota,McIntosh,38051,46.11182017,-99.44145858
-"McKenzie, North Dakota, US",US,North Dakota,McKenzie,38053,47.74133370000001,-103.395905
+"McKenzie, North Dakota, US",US,North Dakota,McKenzie,38053,47.7413337,-103.395905
 "McLean, North Dakota, US",US,North Dakota,McLean,38055,47.60766714,-101.3182418
 "Mercer, North Dakota, US",US,North Dakota,Mercer,38057,47.31213126,-101.8318399
 "Morton, North Dakota, US",US,North Dakota,Morton,38059,46.71681782,-101.2822377
@@ -2743,7 +2778,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Ashland, Ohio, US",US,Ohio,Ashland,39005,40.84772277,-82.27280781
 "Ashtabula, Ohio, US",US,Ohio,Ashtabula,39007,41.70860332,-80.74830218
 "Athens, Ohio, US",US,Ohio,Athens,39009,39.33425634,-82.04278644
-"Auglaize, Ohio, US",US,Ohio,Auglaize,39011,40.55998859,-84.22421429999999
+"Auglaize, Ohio, US",US,Ohio,Auglaize,39011,40.55998859,-84.2242143
 "Belmont, Ohio, US",US,Ohio,Belmont,39013,40.01625942,-80.9924051
 "Brown, Ohio, US",US,Ohio,Brown,39015,38.93416837,-83.86788395
 "Butler, Ohio, US",US,Ohio,Butler,39017,39.44012838,-84.57388716
@@ -2777,7 +2812,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Hocking, Ohio, US",US,Ohio,Hocking,39073,39.49537927,-82.47991446
 "Holmes, Ohio, US",US,Ohio,Holmes,39075,40.56163713,-81.92635677
 "Huron, Ohio, US",US,Ohio,Huron,39077,41.14651175,-82.59867951
-"Jackson, Ohio, US",US,Ohio,Jackson,39079,39.01914254,-82.61818559999998
+"Jackson, Ohio, US",US,Ohio,Jackson,39079,39.01914254,-82.6181856
 "Jefferson, Ohio, US",US,Ohio,Jefferson,39081,40.38614126,-80.76259514
 "Knox, Ohio, US",US,Ohio,Knox,39083,40.39830217,-82.42027563
 "Lake, Ohio, US",US,Ohio,Lake,39085,41.69710807,-81.23676539
@@ -2789,14 +2824,14 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Madison, Ohio, US",US,Ohio,Madison,39097,39.89381073,-83.40178317
 "Mahoning, Ohio, US",US,Ohio,Mahoning,39099,41.01631101,-80.77287029
 "Marion, Ohio, US",US,Ohio,Marion,39101,40.58610662,-83.15736305
-"Medina, Ohio, US",US,Ohio,Medina,39103,41.11770589,-81.89986209999998
+"Medina, Ohio, US",US,Ohio,Medina,39103,41.11770589,-81.8998621
 "Meigs, Ohio, US",US,Ohio,Meigs,39105,39.09224872,-82.0305041
 "Mercer, Ohio, US",US,Ohio,Mercer,39107,40.54043046,-84.62912742
 "Miami, Ohio, US",US,Ohio,Miami,39109,40.0543329,-84.22871271
 "Monroe, Ohio, US",US,Ohio,Monroe,39111,39.72984936,-81.08464734
 "Montgomery, Ohio, US",US,Ohio,Montgomery,39113,39.75394919,-84.29050975
 "Morgan, Ohio, US",US,Ohio,Morgan,39115,39.62081738,-81.85308173
-"Morrow, Ohio, US",US,Ohio,Morrow,39117,40.52363560000001,-82.7892599
+"Morrow, Ohio, US",US,Ohio,Morrow,39117,40.5236356,-82.7892599
 "Muskingum, Ohio, US",US,Ohio,Muskingum,39119,39.96575964,-81.94363275
 "Noble, Ohio, US",US,Ohio,Noble,39121,39.76818851,-81.45937183
 "Ottawa, Ohio, US",US,Ohio,Ottawa,39123,41.53781826,-83.0940185
@@ -2807,7 +2842,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Portage, Ohio, US",US,Ohio,Portage,39133,41.16793482,-81.19735782
 "Preble, Ohio, US",US,Ohio,Preble,39135,39.7420247,-84.64787018
 "Putnam, Ohio, US",US,Ohio,Putnam,39137,41.02094889,-84.1336111
-"Richland, Ohio, US",US,Ohio,Richland,39139,40.77180308,-82.53799609999999
+"Richland, Ohio, US",US,Ohio,Richland,39139,40.77180308,-82.5379961
 "Ross, Ohio, US",US,Ohio,Ross,39141,39.33705391,-83.06000914
 "Sandusky, Ohio, US",US,Ohio,Sandusky,39143,41.35624126,-83.137872
 "Scioto, Ohio, US",US,Ohio,Scioto,39145,38.80270163,-82.98907345
@@ -2819,7 +2854,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Tuscarawas, Ohio, US",US,Ohio,Tuscarawas,39157,40.44214695,-81.47226262
 "Unassigned, Ohio, US",US,Ohio,Unassigned,90039,,
 "Union, Ohio, US",US,Ohio,Union,39159,40.30016061,-83.37239023
-"Van Wert, Ohio, US",US,Ohio,Van Wert,39161,40.8554138,-84.59111700000003
+"Van Wert, Ohio, US",US,Ohio,Van Wert,39161,40.8554138,-84.591117
 "Vinton, Ohio, US",US,Ohio,Vinton,39163,39.25208988,-82.4831444
 "Warren, Ohio, US",US,Ohio,Warren,39165,39.42581994,-84.16557457
 "Washington, Ohio, US",US,Ohio,Washington,39167,39.45690571,-81.49121382
@@ -2857,7 +2892,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Greer, Oklahoma, US",US,Oklahoma,Greer,40055,34.93535801,-99.5605612
 "Harmon, Oklahoma, US",US,Oklahoma,Harmon,40057,34.7440135,-99.84741652
 "Harper, Oklahoma, US",US,Oklahoma,Harper,40059,36.78836519,-99.6679804
-"Haskell, Oklahoma, US",US,Oklahoma,Haskell,40061,35.22257600000001,-95.11513306
+"Haskell, Oklahoma, US",US,Oklahoma,Haskell,40061,35.222576,-95.11513306
 "Hughes, Oklahoma, US",US,Oklahoma,Hughes,40063,35.04912569,-96.24921145
 "Jackson, Oklahoma, US",US,Oklahoma,Jackson,40065,34.58781741,-99.41138784
 "Jefferson, Oklahoma, US",US,Oklahoma,Jefferson,40067,34.11130184,-97.83182974
@@ -2919,11 +2954,11 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Gilliam, Oregon, US",US,Oregon,Gilliam,41021,45.37160076,-120.2048869
 "Grant, Oregon, US",US,Oregon,Grant,41023,44.49024544,-119.0068631
 "Harney, Oregon, US",US,Oregon,Harney,41025,43.06422669,-118.9666306
-"Hood River, Oregon, US",US,Oregon,Hood River,41027,45.51872811,-121.65520359999998
+"Hood River, Oregon, US",US,Oregon,Hood River,41027,45.51872811,-121.6552036
 "Jackson, Oregon, US",US,Oregon,Jackson,41029,42.43201126,-122.7289309
 "Jefferson, Oregon, US",US,Oregon,Jefferson,41031,44.62806839,-121.17832
 "Josephine, Oregon, US",US,Oregon,Josephine,41033,42.3665549,-123.5561938
-"Klamath, Oregon, US",US,Oregon,Klamath,41035,42.68762984,-121.64964609999998
+"Klamath, Oregon, US",US,Oregon,Klamath,41035,42.68762984,-121.6496461
 "Lake, Oregon, US",US,Oregon,Lake,41037,42.79246693,-120.3850163
 "Lane, Oregon, US",US,Oregon,Lane,41039,43.93727035,-122.847753
 "Lincoln, Oregon, US",US,Oregon,Lincoln,41041,44.64252874,-123.869912
@@ -2938,10 +2973,10 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Umatilla, Oregon, US",US,Oregon,Umatilla,41059,45.59073056,-118.7353826
 "Unassigned, Oregon, US",US,Oregon,Unassigned,90041,,
 "Union, Oregon, US",US,Oregon,Union,41061,45.30915495,-118.0068979
-"Wallowa, Oregon, US",US,Oregon,Wallowa,41063,45.57894064,-117.18353799999998
+"Wallowa, Oregon, US",US,Oregon,Wallowa,41063,45.57894064,-117.183538
 "Wasco, Oregon, US",US,Oregon,Wasco,41065,45.16292781,-121.1670954
 "Washington, Oregon, US",US,Oregon,Washington,41067,45.55972701,-123.0955257
-"Wheeler, Oregon, US",US,Oregon,Wheeler,41069,44.72698162,-120.02814270000002
+"Wheeler, Oregon, US",US,Oregon,Wheeler,41069,44.72698162,-120.0281427
 "Yamhill, Oregon, US",US,Oregon,Yamhill,41071,45.23330449,-123.3086963
 "Adams, Pennsylvania, US",US,Pennsylvania,Adams,42001,39.87140411,-77.21610347
 "Allegheny, Pennsylvania, US",US,Pennsylvania,Allegheny,42003,40.46809875,-79.98167747
@@ -2976,7 +3011,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Huntingdon, Pennsylvania, US",US,Pennsylvania,Huntingdon,42061,40.42162652,-77.97673273
 "Indiana, Pennsylvania, US",US,Pennsylvania,Indiana,42063,40.65241041,-79.08963285
 "Jefferson, Pennsylvania, US",US,Pennsylvania,Jefferson,42065,41.12913106,-78.9986361
-"Juniata, Pennsylvania, US",US,Pennsylvania,Juniata,42067,40.53358749,-77.39975129999998
+"Juniata, Pennsylvania, US",US,Pennsylvania,Juniata,42067,40.53358749,-77.3997513
 "Lackawanna, Pennsylvania, US",US,Pennsylvania,Lackawanna,42069,41.43564672,-75.60379201
 "Lancaster, Pennsylvania, US",US,Pennsylvania,Lancaster,42071,40.03904563,-76.24770128
 "Lawrence, Pennsylvania, US",US,Pennsylvania,Lawrence,42073,40.99206278,-80.33393706
@@ -3008,26 +3043,26 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Warren, Pennsylvania, US",US,Pennsylvania,Warren,42123,41.81304978,-79.26969577
 "Washington, Pennsylvania, US",US,Pennsylvania,Washington,42125,40.19208869,-80.24582867
 "Wayne, Pennsylvania, US",US,Pennsylvania,Wayne,42127,41.64938475,-75.29956506
-"Westmoreland, Pennsylvania, US",US,Pennsylvania,Westmoreland,42129,40.31377979999999,-79.46615476
+"Westmoreland, Pennsylvania, US",US,Pennsylvania,Westmoreland,42129,40.3137798,-79.46615476
 "Wyoming, Pennsylvania, US",US,Pennsylvania,Wyoming,42131,41.51955538,-76.01074915
 "York, Pennsylvania, US",US,Pennsylvania,York,42133,39.9210089,-76.73040131
-"Adjuntas, Puerto Rico, US",US,Puerto Rico,Adjuntas,72001,18.180117000000006,-66.754367
-"Aguada, Puerto Rico, US",US,Puerto Rico,Aguada,72003,18.360255,-67.17513100000001
-"Aguadilla, Puerto Rico, US",US,Puerto Rico,Aguadilla,72005,18.459681,-67.12081500000001
+"Adjuntas, Puerto Rico, US",US,Puerto Rico,Adjuntas,72001,18.180117,-66.754367
+"Aguada, Puerto Rico, US",US,Puerto Rico,Aguada,72003,18.360255,-67.175131
+"Aguadilla, Puerto Rico, US",US,Puerto Rico,Aguadilla,72005,18.459681,-67.120815
 "Aguas Buenas, Puerto Rico, US",US,Puerto Rico,Aguas Buenas,72007,18.251619,-66.126806
 "Aibonito, Puerto Rico, US",US,Puerto Rico,Aibonito,72009,18.131361,-66.264131
 "Anasco, Puerto Rico, US",US,Puerto Rico,Anasco,72011,18.287985,-67.120611
 "Arecibo, Puerto Rico, US",US,Puerto Rico,Arecibo,72013,18.406631,-66.675077
-"Arroyo, Puerto Rico, US",US,Puerto Rico,Arroyo,72015,17.998457000000005,-66.056546
-"Barceloneta, Puerto Rico, US",US,Puerto Rico,Barceloneta,72017,18.445533,-66.56053100000001
+"Arroyo, Puerto Rico, US",US,Puerto Rico,Arroyo,72015,17.998457,-66.056546
+"Barceloneta, Puerto Rico, US",US,Puerto Rico,Barceloneta,72017,18.445533,-66.560531
 "Barranquitas, Puerto Rico, US",US,Puerto Rico,Barranquitas,72019,18.201592,-66.30963
 "Bayamon, Puerto Rico, US",US,Puerto Rico,Bayamon,72021,18.34946,-66.168435
 "Cabo Rojo, Puerto Rico, US",US,Puerto Rico,Cabo Rojo,72023,18.040993,-67.154391
 "Caguas, Puerto Rico, US",US,Puerto Rico,Caguas,72025,18.211615,-66.050779
 "Camuy, Puerto Rico, US",US,Puerto Rico,Camuy,72027,18.418578,-66.860206
 "Canovanas, Puerto Rico, US",US,Puerto Rico,Canovanas,72029,18.328802,-65.887612
-"Carolina, Puerto Rico, US",US,Puerto Rico,Carolina,72031,18.374986,-65.95683100000001
-"Catano, Puerto Rico, US",US,Puerto Rico,Catano,72033,18.437269,-66.14330600000001
+"Carolina, Puerto Rico, US",US,Puerto Rico,Carolina,72031,18.374986,-65.956831
+"Catano, Puerto Rico, US",US,Puerto Rico,Catano,72033,18.437269,-66.143306
 "Cayey, Puerto Rico, US",US,Puerto Rico,Cayey,72035,18.102851,-66.14914
 "Ceiba, Puerto Rico, US",US,Puerto Rico,Ceiba,72037,18.251818,-65.666416
 "Ciales, Puerto Rico, US",US,Puerto Rico,Ciales,72039,18.28885,-66.516475
@@ -3035,28 +3070,28 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Coamo, Puerto Rico, US",US,Puerto Rico,Coamo,72043,18.097597,-66.36014
 "Comerio, Puerto Rico, US",US,Puerto Rico,Comerio,72045,18.224687,-66.221622
 "Corozal, Puerto Rico, US",US,Puerto Rico,Corozal,72047,18.304264,-66.327738
-"Culebra, Puerto Rico, US",US,Puerto Rico,Culebra,72049,18.31586,-65.28813000000001
+"Culebra, Puerto Rico, US",US,Puerto Rico,Culebra,72049,18.31586,-65.28813
 "Dorado, Puerto Rico, US",US,Puerto Rico,Dorado,72051,18.436115,-66.278669
 "Fajardo, Puerto Rico, US",US,Puerto Rico,Fajardo,72053,18.318373,-65.666866
 "Florida, Puerto Rico, US",US,Puerto Rico,Florida,72054,18.373715,-66.560488
-"Guanica, Puerto Rico, US",US,Puerto Rico,Guanica,72055,17.982429,-66.91964300000001
-"Guayama, Puerto Rico, US",US,Puerto Rico,Guayama,72057,18.007516,-66.13390799999999
+"Guanica, Puerto Rico, US",US,Puerto Rico,Guanica,72055,17.982429,-66.919643
+"Guayama, Puerto Rico, US",US,Puerto Rico,Guayama,72057,18.007516,-66.133908
 "Guayanilla, Puerto Rico, US",US,Puerto Rico,Guayanilla,72059,18.039942,-66.79186
-"Guaynabo, Puerto Rico, US",US,Puerto Rico,Guaynabo,72061,18.345114,-66.11452299999999
-"Gurabo, Puerto Rico, US",US,Puerto Rico,Gurabo,72063,18.266461,-65.97970500000001
-"Hatillo, Puerto Rico, US",US,Puerto Rico,Hatillo,72065,18.410928,-66.79632600000001
+"Guaynabo, Puerto Rico, US",US,Puerto Rico,Guaynabo,72061,18.345114,-66.114523
+"Gurabo, Puerto Rico, US",US,Puerto Rico,Gurabo,72063,18.266461,-65.979705
+"Hatillo, Puerto Rico, US",US,Puerto Rico,Hatillo,72065,18.410928,-66.796326
 "Hormigueros, Puerto Rico, US",US,Puerto Rico,Hormigueros,72067,18.134532,-67.113972
 "Humacao, Puerto Rico, US",US,Puerto Rico,Humacao,72069,18.145211,-65.810174
 "Isabela, Puerto Rico, US",US,Puerto Rico,Isabela,72071,18.44981,-67.005093
 "Jayuya, Puerto Rico, US",US,Puerto Rico,Jayuya,72073,18.211446,-66.58878
-"Juana Diaz, Puerto Rico, US",US,Puerto Rico,Juana Diaz,72075,18.050764,-66.49458100000001
+"Juana Diaz, Puerto Rico, US",US,Puerto Rico,Juana Diaz,72075,18.050764,-66.494581
 "Juncos, Puerto Rico, US",US,Puerto Rico,Juncos,72077,18.223793,-65.909109
 "Lajas, Puerto Rico, US",US,Puerto Rico,Lajas,72079,18.011661,-67.040585
 "Lares, Puerto Rico, US",US,Puerto Rico,Lares,72081,18.269035,-66.867236
 "Las Marias, Puerto Rico, US",US,Puerto Rico,Las Marias,72083,18.23679,-66.98362
-"Las Piedras, Puerto Rico, US",US,Puerto Rico,Las Piedras,72085,18.187527,-65.86946800000001
-"Loiza, Puerto Rico, US",US,Puerto Rico,Loiza,72087,18.425688,-65.89943000000001
-"Luquillo, Puerto Rico, US",US,Puerto Rico,Luquillo,72089,18.342114,-65.72509699999999
+"Las Piedras, Puerto Rico, US",US,Puerto Rico,Las Piedras,72085,18.187527,-65.869468
+"Loiza, Puerto Rico, US",US,Puerto Rico,Loiza,72087,18.425688,-65.89943
+"Luquillo, Puerto Rico, US",US,Puerto Rico,Luquillo,72089,18.342114,-65.725097
 "Manati, Puerto Rico, US",US,Puerto Rico,Manati,72091,18.420473,-66.490461
 "Maricao, Puerto Rico, US",US,Puerto Rico,Maricao,72093,18.171795,-66.942126
 "Maunabo, Puerto Rico, US",US,Puerto Rico,Maunabo,72095,18.017889,-65.922235
@@ -3074,20 +3109,20 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Rincon, Puerto Rico, US",US,Puerto Rico,Rincon,72117,18.335443,-67.23174
 "Rio Grande, Puerto Rico, US",US,Puerto Rico,Rio Grande,72119,18.346329,-65.813742
 "Sabana Grande, Puerto Rico, US",US,Puerto Rico,Sabana Grande,72121,18.08282,-66.943758
-"Salinas, Puerto Rico, US",US,Puerto Rico,Salinas,72123,18.010386999999994,-66.256592
-"San German, Puerto Rico, US",US,Puerto Rico,San German,72125,18.111484,-67.03858100000001
+"Salinas, Puerto Rico, US",US,Puerto Rico,Salinas,72123,18.010387,-66.256592
+"San German, Puerto Rico, US",US,Puerto Rico,San German,72125,18.111484,-67.038581
 "San Juan, Puerto Rico, US",US,Puerto Rico,San Juan,72127,18.386933,-66.061128
 "San Lorenzo, Puerto Rico, US",US,Puerto Rico,San Lorenzo,72129,18.147987,-65.976392
 "San Sebastian, Puerto Rico, US",US,Puerto Rico,San Sebastian,72131,18.328646,-66.971214
 "Santa Isabel, Puerto Rico, US",US,Puerto Rico,Santa Isabel,72133,17.994525,-66.388913
 "Toa Alta, Puerto Rico, US",US,Puerto Rico,Toa Alta,72135,18.362406,-66.246616
 "Toa Baja, Puerto Rico, US",US,Puerto Rico,Toa Baja,72137,18.431446,-66.213553
-"Trujillo Alto, Puerto Rico, US",US,Puerto Rico,Trujillo Alto,72139,18.336159,-65.99888399999999
+"Trujillo Alto, Puerto Rico, US",US,Puerto Rico,Trujillo Alto,72139,18.336159,-65.998884
 "Unassigned, Puerto Rico, US",US,Puerto Rico,Unassigned,72999,,
 "Utuado, Puerto Rico, US",US,Puerto Rico,Utuado,72141,18.271214,-66.702984
 "Vega Alta, Puerto Rico, US",US,Puerto Rico,Vega Alta,72143,18.409346,-66.33725
 "Vega Baja, Puerto Rico, US",US,Puerto Rico,Vega Baja,72145,18.428262,-66.397924
-"Vieques, Puerto Rico, US",US,Puerto Rico,Vieques,72147,18.123276,-65.44097099999999
+"Vieques, Puerto Rico, US",US,Puerto Rico,Vieques,72147,18.123276,-65.440971
 "Villalba, Puerto Rico, US",US,Puerto Rico,Villalba,72149,18.127951,-66.473115
 "Yabucoa, Puerto Rico, US",US,Puerto Rico,Yabucoa,72151,18.070399,-65.896289
 "Yauco, Puerto Rico, US",US,Puerto Rico,Yauco,72153,18.080374,-66.858814
@@ -3110,7 +3145,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Charleston, South Carolina, US",US,South Carolina,Charleston,45019,32.82487866,-79.96512315
 "Cherokee, South Carolina, US",US,South Carolina,Cherokee,45021,35.05122251,-81.61828622
 "Chester, South Carolina, US",US,South Carolina,Chester,45023,34.69249168,-81.1583216
-"Chesterfield, South Carolina, US",US,South Carolina,Chesterfield,45025,34.64137396,-80.15640140000002
+"Chesterfield, South Carolina, US",US,South Carolina,Chesterfield,45025,34.64137396,-80.1564014
 "Clarendon, South Carolina, US",US,South Carolina,Clarendon,45027,33.66610974,-80.21647898
 "Colleton, South Carolina, US",US,South Carolina,Colleton,45029,32.87582989,-80.67641292
 "Darlington, South Carolina, US",US,South Carolina,Darlington,45031,34.33358335,-79.96027485
@@ -3218,7 +3253,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Bledsoe, Tennessee, US",US,Tennessee,Bledsoe,47007,35.59942968,-85.20611967
 "Blount, Tennessee, US",US,Tennessee,Blount,47009,35.68938198,-83.92847788
 "Bradley, Tennessee, US",US,Tennessee,Bradley,47011,35.15739424,-84.857186
-"Campbell, Tennessee, US",US,Tennessee,Campbell,47013,36.40355516,-84.15108559999999
+"Campbell, Tennessee, US",US,Tennessee,Campbell,47013,36.40355516,-84.1510856
 "Cannon, Tennessee, US",US,Tennessee,Cannon,47015,35.80990797,-86.05738983
 "Carroll, Tennessee, US",US,Tennessee,Carroll,47017,35.97366108,-88.45189331
 "Carter, Tennessee, US",US,Tennessee,Carter,47019,36.28969086,-82.12588974
@@ -3257,10 +3292,10 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Humphreys, Tennessee, US",US,Tennessee,Humphreys,47085,36.03958805,-87.77992872
 "Jackson, Tennessee, US",US,Tennessee,Jackson,47087,36.36380466,-85.67239905
 "Jefferson, Tennessee, US",US,Tennessee,Jefferson,47089,36.04818632,-83.45148924
-"Johnson, Tennessee, US",US,Tennessee,Johnson,47091,36.45523950000001,-81.84886538
+"Johnson, Tennessee, US",US,Tennessee,Johnson,47091,36.4552395,-81.84886538
 "Knox, Tennessee, US",US,Tennessee,Knox,47093,35.99508821,-83.94635435
-"Lake, Tennessee, US",US,Tennessee,Lake,47095,36.34180170000001,-89.48921915
-"Lauderdale, Tennessee, US",US,Tennessee,Lauderdale,47097,35.75893438,-89.63015909999999
+"Lake, Tennessee, US",US,Tennessee,Lake,47095,36.3418017,-89.48921915
+"Lauderdale, Tennessee, US",US,Tennessee,Lauderdale,47097,35.75893438,-89.6301591
 "Lawrence, Tennessee, US",US,Tennessee,Lawrence,47099,35.21675201,-87.39787695
 "Lewis, Tennessee, US",US,Tennessee,Lewis,47101,35.52853208,-87.49022694
 "Lincoln, Tennessee, US",US,Tennessee,Lincoln,47103,35.13738622,-86.58910106
@@ -3281,7 +3316,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Out of TN, Tennessee, US",US,Tennessee,Out of TN,80047,,
 "Overton, Tennessee, US",US,Tennessee,Overton,47133,36.34117832,-85.28989535
 "Perry, Tennessee, US",US,Tennessee,Perry,47135,35.63708728,-87.86139634
-"Pickett, Tennessee, US",US,Tennessee,Pickett,47137,36.55606529,-85.07763299999998
+"Pickett, Tennessee, US",US,Tennessee,Pickett,47137,36.55606529,-85.077633
 "Polk, Tennessee, US",US,Tennessee,Polk,47139,35.12245443,-84.52075859
 "Putnam, Tennessee, US",US,Tennessee,Putnam,47141,36.14005459,-85.50646123
 "Rhea, Tennessee, US",US,Tennessee,Rhea,47143,35.60536161,-84.93076643
@@ -3303,7 +3338,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Union, Tennessee, US",US,Tennessee,Union,47173,36.28590426,-83.83651902
 "Van Buren, Tennessee, US",US,Tennessee,Van Buren,47175,35.69864497,-85.45221699
 "Warren, Tennessee, US",US,Tennessee,Warren,47177,35.6728299,-85.77969117
-"Washington, Tennessee, US",US,Tennessee,Washington,47179,36.29472368,-82.49454720000001
+"Washington, Tennessee, US",US,Tennessee,Washington,47179,36.29472368,-82.4945472
 "Wayne, Tennessee, US",US,Tennessee,Wayne,47181,35.23868267,-87.78644456
 "Weakley, Tennessee, US",US,Tennessee,Weakley,47183,36.29896232,-88.71990865
 "White, Tennessee, US",US,Tennessee,White,47185,35.92929884,-85.45591799
@@ -3329,7 +3364,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Bosque, Texas, US",US,Texas,Bosque,48035,31.89978581,-97.63613524
 "Bowie, Texas, US",US,Texas,Bowie,48037,33.44626922,-94.41834132
 "Brazoria, Texas, US",US,Texas,Brazoria,48039,29.18757369,-95.44563172
-"Brazos, Texas, US",US,Texas,Brazos,48041,30.663644800000004,-96.30205577
+"Brazos, Texas, US",US,Texas,Brazos,48041,30.6636448,-96.30205577
 "Brewster, Texas, US",US,Texas,Brewster,48043,29.81008251,-103.2520326
 "Briscoe, Texas, US",US,Texas,Briscoe,48045,34.53026962,-101.2084947
 "Brooks, Texas, US",US,Texas,Brooks,48047,27.03103197,-98.21808402
@@ -3346,7 +3381,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Castro, Texas, US",US,Texas,Castro,48069,34.53016752,-102.2617243
 "Chambers, Texas, US",US,Texas,Chambers,48071,29.70972016,-94.67154501
 "Cherokee, Texas, US",US,Texas,Cherokee,48073,31.837258,-95.16559897
-"Childress, Texas, US",US,Texas,Childress,48075,34.529304100000004,-100.2077916
+"Childress, Texas, US",US,Texas,Childress,48075,34.5293041,-100.2077916
 "Clay, Texas, US",US,Texas,Clay,48077,33.78686685,-98.20771198
 "Cochran, Texas, US",US,Texas,Cochran,48079,33.60425307,-102.8284499
 "Coke, Texas, US",US,Texas,Coke,48081,31.88911733,-100.5297533
@@ -3437,7 +3472,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Johnson, Texas, US",US,Texas,Johnson,48251,32.37877812,-97.36615819
 "Jones, Texas, US",US,Texas,Jones,48253,32.73997145,-99.87861576
 "Karnes, Texas, US",US,Texas,Karnes,48255,28.90705334,-97.85960149
-"Kaufman, Texas, US",US,Texas,Kaufman,48257,32.599141700000004,-96.28734728
+"Kaufman, Texas, US",US,Texas,Kaufman,48257,32.5991417,-96.28734728
 "Kendall, Texas, US",US,Texas,Kendall,48259,29.94414155,-98.7113588
 "Kenedy, Texas, US",US,Texas,Kenedy,48261,26.92601662,-97.66413984
 "Kent, Texas, US",US,Texas,Kent,48263,33.18104136,-100.7780939
@@ -3474,7 +3509,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Medina, Texas, US",US,Texas,Medina,48325,29.3557301,-99.11030298
 "Menard, Texas, US",US,Texas,Menard,48327,30.88990665,-99.8204794
 "Midland, Texas, US",US,Texas,Midland,48329,31.86904128,-102.0315682
-"Milam, Texas, US",US,Texas,Milam,48331,30.78581830000001,-96.97718698
+"Milam, Texas, US",US,Texas,Milam,48331,30.7858183,-96.97718698
 "Mills, Texas, US",US,Texas,Mills,48333,31.49557106,-98.59272068
 "Mitchell, Texas, US",US,Texas,Mitchell,48335,32.30623474,-100.9212058
 "Montague, Texas, US",US,Texas,Montague,48337,33.67521893,-97.72500958
@@ -3491,7 +3526,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Oldham, Texas, US",US,Texas,Oldham,48359,35.40425596,-102.6027606
 "Orange, Texas, US",US,Texas,Orange,48361,30.11879481,-93.89412775
 "Palo Pinto, Texas, US",US,Texas,Palo Pinto,48363,32.75310985,-98.31319001
-"Panola, Texas, US",US,Texas,Panola,48365,32.163959600000005,-94.30552481
+"Panola, Texas, US",US,Texas,Panola,48365,32.1639596,-94.30552481
 "Parker, Texas, US",US,Texas,Parker,48367,32.77757172,-97.80500621
 "Parmer, Texas, US",US,Texas,Parmer,48369,34.52993409,-102.7844668
 "Pecos, Texas, US",US,Texas,Pecos,48371,30.78097267,-102.7241261
@@ -3568,7 +3603,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Central Utah, Utah, US",US,Utah,Central Utah,,39.37231946,-111.5758676
 "Davis, Utah, US",US,Utah,Davis,49011,40.99001837,-112.1139997
 "Salt Lake, Utah, US",US,Utah,Salt Lake,49035,40.66616532,-111.9216011
-"San Juan, Utah, US",US,Utah,San Juan,49037,37.62762978,-109.80337140000002
+"San Juan, Utah, US",US,Utah,San Juan,49037,37.62762978,-109.8033714
 "Southeast Utah, Utah, US",US,Utah,Southeast Utah,,38.99617072,-110.7013958
 "Southwest Utah, Utah, US",US,Utah,Southwest Utah,,37.85447192,-111.4418764
 "Summit, Utah, US",US,Utah,Summit,49043,40.86688146,-110.9535882
@@ -3619,12 +3654,12 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Charlotte, Virginia, US",US,Virginia,Charlotte,51037,37.01909701,-78.66314092
 "Charlottesville, Virginia, US",US,Virginia,Charlottesville,51540,38.03527919,-78.48569588
 "Chesapeake, Virginia, US",US,Virginia,Chesapeake,51550,36.67670048,-76.30545744
-"Chesterfield, Virginia, US",US,Virginia,Chesterfield,51041,37.37373208,-77.58680140000001
+"Chesterfield, Virginia, US",US,Virginia,Chesterfield,51041,37.37373208,-77.5868014
 "Clarke, Virginia, US",US,Virginia,Clarke,51043,39.11271747,-77.99199425
 "Colonial Heights, Virginia, US",US,Virginia,Colonial Heights,51570,37.26420587,-77.39609676
 "Covington, Virginia, US",US,Virginia,Covington,51580,37.7824656,-79.98631446
 "Craig, Virginia, US",US,Virginia,Craig,51045,37.48133648,-80.21072274
-"Culpeper, Virginia, US",US,Virginia,Culpeper,51047,38.48199985,-77.95630870000002
+"Culpeper, Virginia, US",US,Virginia,Culpeper,51047,38.48199985,-77.9563087
 "Cumberland, Virginia, US",US,Virginia,Cumberland,51049,37.51328851,-78.24398086
 "Danville, Virginia, US",US,Virginia,Danville,51590,36.58022376,-79.40395668
 "Dickenson, Virginia, US",US,Virginia,Dickenson,51051,37.12560977,-82.35124171
@@ -3632,7 +3667,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Emporia, Virginia, US",US,Virginia,Emporia,51595,36.69455571,-77.53406129
 "Essex, Virginia, US",US,Virginia,Essex,51057,37.93357639,-76.94230311
 "Fairfax, Virginia, US",US,Virginia,Fairfax,51059,38.83677558,-77.27565836
-"Fairfax City, Virginia, US",US,Virginia,Fairfax City,51600,38.85157547,-77.29779640000002
+"Fairfax City, Virginia, US",US,Virginia,Fairfax City,51600,38.85157547,-77.2977964
 "Falls Church, Virginia, US",US,Virginia,Falls Church,51610,38.88485255,-77.17560759
 "Fauquier, Virginia, US",US,Virginia,Fauquier,51061,38.73564842,-77.80647472
 "Floyd, Virginia, US",US,Virginia,Floyd,51063,36.9302126,-80.36738849
@@ -3684,7 +3719,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Northumberland, Virginia, US",US,Virginia,Northumberland,51133,37.89202088,-76.41949732
 "Norton, Virginia, US",US,Virginia,Norton,51720,36.93357076,-82.62750411
 "Nottoway, Virginia, US",US,Virginia,Nottoway,51135,37.1435975,-78.05065922
-"Orange, Virginia, US",US,Virginia,Orange,51137,38.24530219,-78.01560400000002
+"Orange, Virginia, US",US,Virginia,Orange,51137,38.24530219,-78.015604
 "Page, Virginia, US",US,Virginia,Page,51139,38.61807452,-78.48797204
 "Patrick, Virginia, US",US,Virginia,Patrick,51141,36.6801638,-80.2865648
 "Petersburg, Virginia, US",US,Virginia,Petersburg,51730,37.20530399,-77.39368102
@@ -3696,7 +3731,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Prince George, Virginia, US",US,Virginia,Prince George,51149,37.18497668,-77.22922187
 "Prince William, Virginia, US",US,Virginia,Prince William,51153,38.70916224,-77.48713689
 "Pulaski, Virginia, US",US,Virginia,Pulaski,51155,37.06474963,-80.71229738
-"Radford, Virginia, US",US,Virginia,Radford,51750,37.12222899,-80.56027320000003
+"Radford, Virginia, US",US,Virginia,Radford,51750,37.12222899,-80.5602732
 "Rappahannock, Virginia, US",US,Virginia,Rappahannock,51157,38.68295619,-78.15826963
 "Richmond, Virginia, US",US,Virginia,Richmond,51159,37.937575,-76.72920628
 "Richmond City, Virginia, US",US,Virginia,Richmond City,51760,37.53255773,-77.47966921
@@ -3704,7 +3739,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Roanoke City, Virginia, US",US,Virginia,Roanoke City,51770,37.27791025,-79.96189766
 "Rockbridge, Virginia, US",US,Virginia,Rockbridge,51163,37.81204314,-79.44605905
 "Rockingham, Virginia, US",US,Virginia,Rockingham,51165,38.51006137,-78.87260325
-"Russell, Virginia, US",US,Virginia,Russell,51167,36.93028320000001,-82.10095486
+"Russell, Virginia, US",US,Virginia,Russell,51167,36.9302832,-82.10095486
 "Salem, Virginia, US",US,Virginia,Salem,51775,37.2836193,-80.06219455
 "Scott, Virginia, US",US,Virginia,Scott,51169,36.71466456,-82.60171704
 "Shenandoah, Virginia, US",US,Virginia,Shenandoah,51171,38.85905135,-78.56813762
@@ -3737,13 +3772,13 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Columbia, Washington, US",US,Washington,Columbia,53013,46.29442881,-117.9051983
 "Cowlitz, Washington, US",US,Washington,Cowlitz,53015,46.19074721,-122.6782231
 "Douglas, Washington, US",US,Washington,Douglas,53017,47.7361335,-119.692937
-"Ferry, Washington, US",US,Washington,Ferry,53019,48.471143100000006,-118.5154041
+"Ferry, Washington, US",US,Washington,Ferry,53019,48.4711431,-118.5154041
 "Franklin, Washington, US",US,Washington,Franklin,53021,46.53351425,-118.9018212
 "Garfield, Washington, US",US,Washington,Garfield,53023,46.43197502,-117.5454032
 "Grant, Washington, US",US,Washington,Grant,53025,47.20753737,-119.4500749
 "Grays Harbor, Washington, US",US,Washington,Grays Harbor,53027,47.14003705,-123.7820567
 "Island, Washington, US",US,Washington,Island,53029,48.14713305,-122.5216407
-"Jefferson, Washington, US",US,Washington,Jefferson,53031,47.75003077,-123.56097040000002
+"Jefferson, Washington, US",US,Washington,Jefferson,53031,47.75003077,-123.5609704
 "King, Washington, US",US,Washington,King,53033,47.49137892,-121.8346131
 "Kitsap, Washington, US",US,Washington,Kitsap,53035,47.63479026,-122.6436061
 "Kittitas, Washington, US",US,Washington,Kittitas,53037,47.12521214,-120.679439
@@ -3763,7 +3798,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Stevens, Washington, US",US,Washington,Stevens,53065,48.40035475,-117.8542701
 "Thurston, Washington, US",US,Washington,Thurston,53067,46.9291895,-122.8290656
 "Unassigned, Washington, US",US,Washington,Unassigned,90053,,
-"Wahkiakum, Washington, US",US,Washington,Wahkiakum,53069,46.29180039999999,-123.4250831
+"Wahkiakum, Washington, US",US,Washington,Wahkiakum,53069,46.2918004,-123.4250831
 "Walla Walla, Washington, US",US,Washington,Walla Walla,53071,46.23040051,-118.4775539
 "Whatcom, Washington, US",US,Washington,Whatcom,53073,48.82227976,-121.7490018
 "Whitman, Washington, US",US,Washington,Whitman,53075,46.90022523,-117.5241763
@@ -3820,7 +3855,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Upshur, West Virginia, US",US,West Virginia,Upshur,54097,38.89285061,-80.23689136
 "Wayne, West Virginia, US",US,West Virginia,Wayne,54099,38.14901357,-82.42287994
 "Webster, West Virginia, US",US,West Virginia,Webster,54101,38.49370949,-80.4202023
-"Wetzel, West Virginia, US",US,West Virginia,Wetzel,54103,39.6065771,-80.64016540000001
+"Wetzel, West Virginia, US",US,West Virginia,Wetzel,54103,39.6065771,-80.6401654
 "Wirt, West Virginia, US",US,West Virginia,Wirt,54105,39.02775007,-81.37473928
 "Wood, West Virginia, US",US,West Virginia,Wood,54107,39.20967886,-81.5162836
 "Wyoming, West Virginia, US",US,West Virginia,Wyoming,54109,37.612327,-81.54511071
@@ -3861,7 +3896,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Lincoln, Wisconsin, US",US,Wisconsin,Lincoln,55069,45.33737523,-89.73411273
 "Manitowoc, Wisconsin, US",US,Wisconsin,Manitowoc,55071,44.11946801,-87.80928853
 "Marathon, Wisconsin, US",US,Wisconsin,Marathon,55073,44.89792533,-89.75863384
-"Marinette, Wisconsin, US",US,Wisconsin,Marinette,55075,45.38553432,-88.03324599999998
+"Marinette, Wisconsin, US",US,Wisconsin,Marinette,55075,45.38553432,-88.033246
 "Marquette, Wisconsin, US",US,Wisconsin,Marquette,55077,43.81911946,-89.40073763
 "Menominee, Wisconsin, US",US,Wisconsin,Menominee,55078,45.00422544,-88.70950714
 "Milwaukee, Wisconsin, US",US,Wisconsin,Milwaukee,55079,43.00486062,-87.96733172
@@ -3877,7 +3912,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Price, Wisconsin, US",US,Wisconsin,Price,55099,45.68051754,-90.3609888
 "Racine, Wisconsin, US",US,Wisconsin,Racine,55101,42.74753117,-88.05941254
 "Richland, Wisconsin, US",US,Wisconsin,Richland,55103,43.3762778,-90.43012729
-"Rock, Wisconsin, US",US,Wisconsin,Rock,55105,42.67151616,-89.07147900000002
+"Rock, Wisconsin, US",US,Wisconsin,Rock,55105,42.67151616,-89.071479
 "Rusk, Wisconsin, US",US,Wisconsin,Rusk,55107,45.47498854,-91.1333012
 "Sauk, Wisconsin, US",US,Wisconsin,Sauk,55111,43.42574087,-89.94966132
 "Sawyer, Wisconsin, US",US,Wisconsin,Sawyer,55113,45.87931905,-91.14504927
@@ -3907,7 +3942,7 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Goshen, Wyoming, US",US,Wyoming,Goshen,56015,42.08798185,-104.3534743
 "Hot Springs, Wyoming, US",US,Wyoming,Hot Springs,56017,43.71930657,-108.4423174
 "Johnson, Wyoming, US",US,Wyoming,Johnson,56019,44.04057166,-106.5845174
-"Laramie, Wyoming, US",US,Wyoming,Laramie,56021,41.30702520000001,-104.6887497
+"Laramie, Wyoming, US",US,Wyoming,Laramie,56021,41.3070252,-104.6887497
 "Lincoln, Wyoming, US",US,Wyoming,Lincoln,56023,42.26376367,-110.6563997
 "Natrona, Wyoming, US",US,Wyoming,Natrona,56025,42.96180148,-106.797885
 "Niobrara, Wyoming, US",US,Wyoming,Niobrara,56027,43.05607708,-104.4758896
@@ -3917,9 +3952,9 @@ Turkey,Turkey,,,,38.9637,35.2433
 "Sublette, Wyoming, US",US,Wyoming,Sublette,56035,42.76558279,-109.9130922
 "Sweetwater, Wyoming, US",US,Wyoming,Sweetwater,56037,41.65943896,-108.8827882
 "Teton, Wyoming, US",US,Wyoming,Teton,56039,43.93522482,-110.5890801
-"Uinta, Wyoming, US",US,Wyoming,Uinta,56041,41.2878183,-110.54757820000002
+"Uinta, Wyoming, US",US,Wyoming,Uinta,56041,41.2878183,-110.5475782
 "Unassigned, Wyoming, US",US,Wyoming,Unassigned,90056,,
-"Washakie, Wyoming, US",US,Wyoming,Washakie,56043,43.90451606,-107.68018700000002
+"Washakie, Wyoming, US",US,Wyoming,Washakie,56043,43.90451606,-107.680187
 "Weston, Wyoming, US",US,Wyoming,Weston,56045,43.83961191,-104.5674881
 Uganda,Uganda,,,,1.373333,32.290275
 "Cherkasy Oblast, Ukraine",Ukraine,Cherkasy Oblast,,,49.4444,32.0598
@@ -3944,6 +3979,7 @@ Uganda,Uganda,,,,1.373333,32.290275
 "Sevastopol*, Ukraine",Ukraine,Sevastopol*,,,44.6054,33.522
 "Sumy Oblast, Ukraine",Ukraine,Sumy Oblast,,,50.9077,34.7981
 "Ternopil Oblast, Ukraine",Ukraine,Ternopil Oblast,,,49.5535,25.5948
+"Unknown, Ukraine",Ukraine,Unknown,,,,
 "Vinnytsia Oblast, Ukraine",Ukraine,Vinnytsia Oblast,,,49.2331,28.4682
 "Volyn Oblast, Ukraine",Ukraine,Volyn Oblast,,,50.7472,25.3254
 "Zakarpattia Oblast, Ukraine",Ukraine,Zakarpattia Oblast,,,48.6208,22.2879
@@ -3958,12 +3994,15 @@ United Arab Emirates,United Arab Emirates,,,,23.424076,53.847818
 "England, United Kingdom",United Kingdom,England,,,52.3555,-1.1743
 "Falkland Islands (Malvinas), United Kingdom",United Kingdom,Falkland Islands (Malvinas),,,-51.7963,-59.5236
 "Gibraltar, United Kingdom",United Kingdom,Gibraltar,,,36.1408,-5.3536
+"Guernsey, United Kingdom",United Kingdom,Guernsey,,,49.448196,-2.58949
 "Isle of Man, United Kingdom",United Kingdom,Isle of Man,,,54.2361,-4.5481
+"Jersey, United Kingdom",United Kingdom,Jersey,,,49.2138,-2.1358
 "Montserrat, United Kingdom",United Kingdom,Montserrat,,,16.742498,-62.187366
 "Northern Ireland, United Kingdom",United Kingdom,Northern Ireland,,,54.7877,-6.4923
+"Pitcairn Islands, United Kingdom",United Kingdom,Pitcairn Islands,,,-24.3768,-128.3242
 "Saint Helena, Ascension and Tristan da Cunha, United Kingdom",United Kingdom,"Saint Helena, Ascension and Tristan da Cunha",,,-7.9467,-14.3559
 "Scotland, United Kingdom",United Kingdom,Scotland,,,56.4907,-4.2026
-"Turks and Caicos Islands, United Kingdom",United Kingdom,Turks and Caicos Islands,,,21.69400000000001,-71.7979
+"Turks and Caicos Islands, United Kingdom",United Kingdom,Turks and Caicos Islands,,,21.694,-71.7979
 "Unknown, United Kingdom",United Kingdom,Unknown,,,,
 "Wales, United Kingdom",United Kingdom,Wales,,,52.1307,-3.7837
 Uruguay,Uruguay,,,,-32.5228,-55.7658
@@ -3972,41 +4011,7 @@ Vanuatu,Vanuatu,,,,-15.3767,166.9592
 Venezuela,Venezuela,,,,6.4238,-66.5897
 Vietnam,Vietnam,,,,14.058324,108.277199
 West Bank and Gaza,West Bank and Gaza,,,,31.9522,35.2332
+Winter Olympics 2022,Winter Olympics 2022,,,,39.9042,116.4074
 Yemen,Yemen,,,,15.552727,48.516388
 Zambia,Zambia,,,,-13.133897,27.849332
 Zimbabwe,Zimbabwe,,,,-19.015438,29.154857
-"Copper River, Alaska, US",US,Alaska,Copper River,2066,60.3886,-162.8905196
-"Chugach, Alaska, US",US,Alaska,Chugach,2063,61.16666,-149.9
-"Unknown, China",China,Unknown,,,,
-Kiribati,Kiribati,,,,-3.3704,-168.734
-Palau,Palau,,,,7.515,134.5825
-"Cook Islands, New Zealand",New Zealand,Cook Islands,,,-21.2367,-159.7777
-Summer Olympics 2020,Summer Olympics 2020,,,,35.6491,139.7737
-"Johor, Malaysia",Malaysia,Johor,,,1.4854,103.7618
-"Kedah, Malaysia",Malaysia,Kedah,,,6.1184,100.3685
-"Kelantan, Malaysia",Malaysia,Kelantan,,,6.1254,102.2381
-"Melaka, Malaysia",Malaysia,Melaka,,,2.1896,102.2501
-"Negeri Sembilan, Malaysia",Malaysia,Negeri Sembilan,,,2.7258,101.9424
-"Pahang, Malaysia",Malaysia,Pahang,,,3.8126,103.3256
-"Perak, Malaysia",Malaysia,Perak,,,4.5921,101.0901
-"Perlis, Malaysia",Malaysia,Perlis,,,6.4449,100.2048
-"Pulau Pinang, Malaysia",Malaysia,Pulau Pinang,,,5.4141,100.3288
-"Sabah, Malaysia",Malaysia,Sabah,,,5.9788,116.0753
-"Sarawak, Malaysia",Malaysia,Sarawak,,,1.5533,110.3592
-"Selangor, Malaysia",Malaysia,Selangor,,,3.0738,101.5183
-"Terengganu, Malaysia",Malaysia,Terengganu,,,5.3117,103.1324
-"W.P. Kuala Lumpur, Malaysia",Malaysia,W.P. Kuala Lumpur,,,3.139,101.6869
-"W.P. Labuan, Malaysia",Malaysia,W.P. Labuan,,,5.2831,115.2308
-"W.P. Putrajaya, Malaysia",Malaysia,W.P. Putrajaya,,,2.9264,101.6964
-"Unknown, Malaysia",Malaysia,Unknown,,,,
-Tonga,Tonga,,,,-21.179,-175.1982
-Winter Olympics 2022,Winter Olympics 2022,,,,39.9042,116.4074
-Antarctica,Antarctica,,,,-71.9499,23.347
-"Jersey, United Kingdom",United Kingdom,Jersey,,,49.2138,-2.1358
-"Guernsey, United Kingdom",United Kingdom,Guernsey,,,49.448196,-2.58949
-"Korea, North","Korea, North",,,,40.3399,127.5101
-"Unknown, Ukraine",Ukraine,Unknown,,,,
-Nauru,Nauru,,,,-0.5228,166.9315
-"Niue, New Zealand",New Zealand,Niue,,,-19.0544,-169.8672
-Tuvalu,Tuvalu,,,,-7.1095,177.6493
-"Pitcairn Islands, United Kingdom",United Kingdom,Pitcairn Islands,,,-24.3768,-128.3242

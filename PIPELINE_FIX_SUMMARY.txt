@@ -1,0 +1,53 @@
+==================================================
+PIPELINE STABILIZATION LOG - APRIL 2026
+==================================================
+
+This document summarizes the technical fixes applied to the COVID-19 Data Pipeline to resolve concurrency (parallelism) and data schema inconsistency issues.
+
+--------------------------------------------------
+1. FILE: main.py
+--------------------------------------------------
+ISSUE: 
+Stage separation caused race conditions where threads would overwrite shared CSV files before they could be loaded.
+
+CHANGES:
+- Lines 46-59: Added 'process_date' function to combine transform and load into an atomic task.
+- Lines 61-65: Added 'process_batch' to manage parallel execution of the combined tasks.
+- Lines 93-94: Replaced separate 'transform_batch' and 'load_batch' calls with a single 'process_batch' call.
+
+PURPOSE: 
+Ensures data integrity by processing a single date from raw-to-database in one protected stream.
+
+--------------------------------------------------
+2. FILE: scripts/transform.py
+--------------------------------------------------
+ISSUE: 
+Old data formats (2020) were missing columns, and parallel threads were colliding on a single 'dim_location.csv' file.
+
+CHANGES:
+- Lines 25-34: Added header mapping (e.g., 'Province/State' -> 'province_state') to support early 2020 files.
+- Lines 40-49: Added logic to dynamically generate 'combined_key' if missing.
+- Lines 99-103: Added 'format="mixed"' to pd.to_datetime to resolve parsing warnings.
+- Lines 142-143: Changed output filenames to include the date (e.g., 'dim_{date}.csv').
+
+PURPOSE: 
+Standardizes 3 years of varying CSV schemas and prevents file write collisions during parallel runs.
+
+--------------------------------------------------
+3. FILE: scripts/load.py
+--------------------------------------------------
+ISSUE: 
+Database strictness caused crashes on decimals (1.0 vs 1), column misalignment, and deadlocks.
+
+CHANGES:
+- Lines 23-38: Modified 'copy_to_postgres' to explicitly list column names in the COPY command. This skips the 'id' serial column.
+- Lines 66-70: Added explicit casting of numeric columns to 'int' to remove '.0' decimals that PostgreSQL rejects.
+- Lines 81-119: Wrapped the DB logic in a 'while' loop with retry logic (3 attempts) to handle deadlocks.
+- Lines 100-101: Generated unique temporary table names (e.g., 'temp_dim_01_22_2020') per thread.
+
+PURPOSE: 
+Allows the pipeline to handle high-concurrency database inserts and strict PostgreSQL data types.
+
+==================================================
+STATUS: Pipeline Verified & Thread-Safe
+==================================================
